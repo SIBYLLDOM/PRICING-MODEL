@@ -1,0 +1,4626 @@
+[
+  {
+    "Article_Number": "2B5ST",
+    "Description": "ENDOPATH XCEL\u2122 Bladeless Trocar with OPTIVIEW\u2122 Technology, 5mm diameter, 75mm length, Stability",
+    "Diameter": 5,
+    "Length": 75,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR05"
+  },
+  {
+    "Article_Number": "2B5LT",
+    "Description": "ENDOPATH XCEL\u2122 Bladeless Trocar with OPTIVIEW\u2122 Technology, 5mm diameter, 100mm length, Stability",
+    "Diameter": 5,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR0505"
+  },
+  {
+    "Article_Number": "2B5XT",
+    "Description": "ENDOPATH XCEL\u2122 Bladeless Trocar with OPTIVIEW\u2122 Technology, 5mm diameter, 150mm length, Stability",
+    "Diameter": 5,
+    "Length": 150,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2B12LT",
+    "Description": "ENDOPATH XCEL\u2122 Bladeless Trocar with OPTIVIEW\u2122 Technology, 12mm diameter, 100mm length, Stability",
+    "Diameter": 12,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR12"
+  },
+  {
+    "Article_Number": "2B12XT",
+    "Description": "ENDOPATH XCEL\u2122 Bladeless Trocar with OPTIVIEW\u2122 Technology, 12mm diameter, 150mm length, Stability",
+    "Diameter": 12,
+    "Length": 150,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2H12LP",
+    "Description": "ENDOPATH XCEL\u2122 BluntTip Trocar with OPTIVIEW\u2122 Technology, 12mm diameter, 100mm length, Smooth",
+    "Diameter": 12,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR12"
+  },
+  {
+    "Article_Number": "2D5ST",
+    "Description": "ENDOPATH XCEL\u2122 DilatingTip Trocar with OPTIVIEW\u2122 Technology, 5mm diameter, 75mm length, Stability",
+    "Diameter": 5,
+    "Length": 75,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR05"
+  },
+  {
+    "Article_Number": "2D5LT",
+    "Description": "ENDOPATH XCEL\u2122 DilatingTip Trocar with OPTIVIEW\u2122 Technology, 5mm diameter, 100mm length, Stability",
+    "Diameter": 5,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR0505"
+  },
+  {
+    "Article_Number": "2D12LT",
+    "Description": "ENDOPATH XCEL\u2122 DilatingTip Trocar with OPTIVIEW\u2122 Technology, 12mm diameter, 100mm length, Stability",
+    "Diameter": 12,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR12"
+  },
+  {
+    "Article_Number": "2D12XT",
+    "Description": "ENDOPATH XCEL\u2122 DilatingTip Trocar with OPTIVIEW\u2122 Technology, 12mm diameter, 150mm length, Stability",
+    "Diameter": 12,
+    "Length": 150,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2CB5ST",
+    "Description": "ENDOPATH XCEL\u2122 Universal Sleeves with OPTIVIEW\u2122 Technology, 5mm diameter, 75mm length, Stability",
+    "Diameter": 5,
+    "Length": 75,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR05"
+  },
+  {
+    "Article_Number": "2CB5LT",
+    "Description": "ENDOPATH XCEL\u2122 Universal Sleeves with OPTIVIEW\u2122 Technology, 5mm diameter, 100mm length, Stability",
+    "Diameter": 5,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR0505"
+  },
+  {
+    "Article_Number": "2CB12LT",
+    "Description": "ENDOPATH XCEL\u2122 Universal Sleeves with OPTIVIEW\u2122 Technology, 12mm diameter, 100mm length, Stability",
+    "Diameter": 12,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR12"
+  },
+  {
+    "Article_Number": "B5ST",
+    "Description": "5mm Bladeless Trocar, 75mm Stability",
+    "Diameter": 5,
+    "Length": 75,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR05"
+  },
+  {
+    "Article_Number": "B5LT",
+    "Description": "5mm Bladeless Trocar, 100mm Stability",
+    "Diameter": 5,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR0505"
+  },
+  {
+    "Article_Number": "B5XT",
+    "Description": "5mm Bladeless Trocar, 150mm Stability",
+    "Diameter": 5,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "B8LT",
+    "Description": "8mm Bladeless Trocar, 100mm Stability",
+    "Diameter": 8,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "B11LT",
+    "Description": "11mm Bladeless Trocar, 100mm Stability",
+    "Diameter": 11,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "B11LP",
+    "Description": "11mm Bladeless Trocar, 100mm Smooth",
+    "Diameter": 11,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "B12SRT",
+    "Description": "12mm Bladeless Trocar, 75mm Stability",
+    "Diameter": 12,
+    "Length": 75,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "B12LT",
+    "Description": "12mm Bladeless Trocar, 100mm Stability",
+    "Diameter": 12,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR12"
+  },
+  {
+    "Article_Number": "B12XT",
+    "Description": "12mm Bladeless Trocar, 150mm Stability",
+    "Diameter": 12,
+    "Length": 150,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "B15LT",
+    "Description": "15mm Bladeless Trocar, 100mm Stability",
+    "Diameter": 15,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR15"
+  },
+  {
+    "Article_Number": "D5ST",
+    "Description": "5mm Dilating Tip Trocar, 75mm Stability",
+    "Diameter": 5,
+    "Length": 75,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR05"
+  },
+  {
+    "Article_Number": "D5LT",
+    "Description": "5mm Dilating Tip Trocar, 100mm Stability",
+    "Diameter": 5,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR0505"
+  },
+  {
+    "Article_Number": "D11LT",
+    "Description": "11mm Dilating Tip Trocar, 100mm Stability",
+    "Diameter": 11,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "D12LT",
+    "Description": "12mm Dilating Tip Trocar, 100mm Stability",
+    "Diameter": 12,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR12"
+  },
+  {
+    "Article_Number": "D12XT",
+    "Description": "12mm Dilating Tip Trocar, 150mm Stability",
+    "Diameter": 12,
+    "Length": 150,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "H12LP",
+    "Description": "12mm Blunt Tip Trocar, 100mm Smooth",
+    "Diameter": 12,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "CB5ST",
+    "Description": "5mm, 75mm Stability",
+    "Diameter": 5,
+    "Length": 75,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR05"
+  },
+  {
+    "Article_Number": "CB5LT",
+    "Description": "5mm, 100mm Stability",
+    "Diameter": 5,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR0505"
+  },
+  {
+    "Article_Number": "CB11LT",
+    "Description": "11mm, 100mm Stability",
+    "Diameter": 11,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "CB12LT",
+    "Description": "12mm, 100mm Stability",
+    "Diameter": 12,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR12"
+  },
+  {
+    "Article_Number": "TB5ST",
+    "Description": "5mm, 75mm Stability",
+    "Diameter": 5,
+    "Length": 75,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR05"
+  },
+  {
+    "Article_Number": "TB12ST",
+    "Description": "12mm, 75mm Stability",
+    "Diameter": 12,
+    "Length": 75,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "CTB5ST",
+    "Description": "5mm, 75mm Stability",
+    "Diameter": 5,
+    "Length": 75,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR05"
+  },
+  {
+    "Article_Number": "CTB5LT",
+    "Description": "5mm, 100mm Stability",
+    "Diameter": 5,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR0505"
+  },
+  {
+    "Article_Number": "CTB11LT",
+    "Description": "11mm, 100mm Stability",
+    "Diameter": 11,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "CTB12LT",
+    "Description": "12mm, 100mm Stability",
+    "Diameter": 12,
+    "Length": 100,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR12"
+  },
+  {
+    "Article_Number": "23NBS",
+    "Description": "2mm/3mm, 65mm Smooth",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "23NBL",
+    "Description": "2mm/3mm, 100mm Smooth",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "355NS",
+    "Description": "5mm, 65mm Non-shielded",
+    "Diameter": 5,
+    "Length": 65,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR05"
+  },
+  {
+    "Article_Number": "TT012",
+    "Description": "10mm/12mm, 75mm Rigid",
+    "Diameter": 10,
+    "Length": 75,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FP015",
+    "Description": "FLEXIPATH\u2122 Flexible Thoracic Trocar 15mm",
+    "Diameter": 15,
+    "Length": 80,
+    "Packing unit": "6 per box",
+    "Meril_code": "ELR15"
+  },
+  {
+    "Article_Number": "FP020",
+    "Description": "FLEXIPATH\u2122 Flexible Thoracic Trocar 20mm",
+    "Diameter": 20,
+    "Length": 80,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PN120",
+    "Description": "ENDOPATH\u2122 lnsufflation Needle Pneumoperitoneum 120mm",
+    "Diameter": null,
+    "Length": 120,
+    "Packing unit": "12",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PN150",
+    "Description": "ENDOPATH\u2122 lnsufflation Needle Pneumoperitoneum 150mm",
+    "Diameter": null,
+    "Length": 150,
+    "Packing unit": "12",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "UV120",
+    "Description": "ENDOPATH\u2122 lnsufflation Needle Ultra Veress 120mm",
+    "Diameter": null,
+    "Length": 120,
+    "Packing unit": "12",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FLR01",
+    "Description": "ENDOPATH DEXTRUS\u2122 Minimally Invasive Access System - Fixed-length access retractor-small <4cm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FLR02",
+    "Description": "ENDOPATH DEXTRUS\u2122 Minimally Invasive Access System - Fixed-length access retractor-medium 4-7cm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FLR03",
+    "Description": "ENDOPATH DEXTRUS\u2122 Minimally Invasive Access System - Fixed-length access retractor-large >7cm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "3013SP",
+    "Description": "SURGICEL\u2122 Powder Absorbable Hemostat",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "5 per box",
+    "Meril_code": "FAGS-POWDER 1GM"
+  },
+  {
+    "Article_Number": "3123SPEA",
+    "Description": "SURGICEL\u2122 Endoscopic Applicator",
+    "Diameter": null,
+    "Length": 36,
+    "Packing unit": "5 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2081",
+    "Description": "SURGICEL SNoW\u2122 Hemostat 1in x 2in",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "10 per case",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2082",
+    "Description": "SURGICEL SNoW\u2122 Hemostat 2in x 4in",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "10 per case",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2083",
+    "Description": "SURGICEL SNoW\u2122 Hemostat 4in x 4in",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "10 per case",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "1961",
+    "Description": "SURGICEL\u2122 FIBRILLAR\u2122 Hemostat 1in x 2in",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "10 per case",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "1962",
+    "Description": "SURGICEL\u2122 FIBRILLAR\u2122 Hemostat 2in x 4in",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "10 per case",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "1963",
+    "Description": "SURGICEL\u2122 FIBRILLAR\u2122 Hemostat 4in x 4in",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "10 per case",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "1943S",
+    "Description": "SURGICEL\u2122 NU-KNIT\u2122 Hemostat 3in x 4in",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12 per case",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "1946",
+    "Description": "SURGICEL\u2122 NU-KNIT\u2122 Hemostat 6in x 9in",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "10 per case",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "1951",
+    "Description": "SURGICEL\u2122 Original Hemostat 2in x 14in",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "24 per case",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "1952S",
+    "Description": "SURGICEL\u2122 Original Hemostat 4in x 8in",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12 per case",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "1953",
+    "Description": "SURGICEL\u2122 Original Hemostat 2in x 3in",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "24 per case",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "1955",
+    "Description": "SURGICEL\u2122 Original Hemostat 0.5in x 2in",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "24 per case",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "1969",
+    "Description": "SURGIFOAM\u2122 Absorbable Gelatin Sponge - Oral",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "24",
+    "Meril_code": "FAGS-8030T"
+  },
+  {
+    "Article_Number": "1972",
+    "Description": "SURGIFOAM\u2122 Absorbable Gelatin Sponge 2cm x 6cm x 7mm (12-7)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12",
+    "Meril_code": "FAGS-8030T"
+  },
+  {
+    "Article_Number": "1973",
+    "Description": "SURGIFOAM\u2122 Absorbable Gelatin Sponge 8cm x 6.25cm x 10mm (50)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "4",
+    "Meril_code": "FAGS-8030T"
+  },
+  {
+    "Article_Number": "1974",
+    "Description": "SURGIFOAM\u2122 Absorbable Gelatin Sponge 8cm x 12.5cm x 10mm (100)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6",
+    "Meril_code": "FAGS-8030T"
+  },
+  {
+    "Article_Number": "1975",
+    "Description": "SURGIFOAM\u2122 Absorbable Gelatin Sponge 8cm x 12.5cm x 2mm (100c)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6",
+    "Meril_code": "FAGS-8030T"
+  },
+  {
+    "Article_Number": "1977",
+    "Description": "SURGIFOAM\u2122 Absorbable Gelatin Sponge Hemorrhoidectomy Sponge 8cm x 3cm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "5",
+    "Meril_code": "FAGS-8030T"
+  },
+  {
+    "Article_Number": "EVT5024",
+    "Description": "EVARREST\u2122 Fibrin Sealant Patch 2in x 4in (5.1cm x 10.2cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "2",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2994",
+    "Description": "SURGIFLO\u2122 Hemostatic Matrix Kit with thrombin (fully sterile) 8mL",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2991",
+    "Description": "SURGIFLO\u2122 Hemostatic Matrix 8mL",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "MS1995",
+    "Description": "SURGIFLO\u2122 Endoscopic Applicator 34cm",
+    "Diameter": null,
+    "Length": 34,
+    "Packing unit": "6",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "VST02",
+    "Description": "VISTASEAL\u2122 Fibrin Sealant (Human), 2mL",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "VST04",
+    "Description": "VISTASEAL\u2122 Fibrin Sealant (Human), 4mL",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "VST10",
+    "Description": "VISTASEAL\u2122 Fibrin Sealant (Human), 10mL",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "04VST10",
+    "Description": "VISTASEAL\u2122 Fibrin Sealant (Human) 10mL- 4 pack Kit",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "4",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "12VST10",
+    "Description": "VISTASEAL\u2122 Fibrin Sealant (Human) 10mL- 12 pack Kit",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "04VST04",
+    "Description": "VISTASEAL\u2122 Fibrin Sealant (Human) 4mL- 4 pack Kit",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "4",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "12VST04",
+    "Description": "VISTASEAL\u2122 Fibrin Sealant (Human) 4mL- 12 pack Kit",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "VSTL35",
+    "Description": "VISTASEAL\u2122 Laparoscopic Dual Applicator 35cm Rigid",
+    "Diameter": null,
+    "Length": 35,
+    "Packing unit": "3",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "VSTL45",
+    "Description": "VISTASEAL\u2122 Laparoscopic Dual Applicator 45cm Flexible",
+    "Diameter": null,
+    "Length": 45,
+    "Packing unit": "3",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "VSTAS1E",
+    "Description": "VISTASEAL\u2122 Replacement Dual Applicators",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "HAR1120",
+    "Description": "HARMONIC\u2122 1100 Shears, 5mm diameter, 20cm length, Curved",
+    "Diameter": 5,
+    "Length": 20,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "HAR1136",
+    "Description": "HARMONIC\u2122 1100 Shears, 5mm diameter, 36cm length, Curved",
+    "Diameter": 5,
+    "Length": 36,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "HAR723",
+    "Description": "HARMONIC\u2122 700 with Adaptive Tissue Technology, 5mm diameter, 23cm length, Curved",
+    "Diameter": 5,
+    "Length": 23,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "HAR736",
+    "Description": "HARMONIC\u2122 700 with Adaptive Tissue Technology, 5mm diameter, 36cm length, Curved",
+    "Diameter": 5,
+    "Length": 36,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "HAR745",
+    "Description": "HARMONIC\u2122 700 with Adaptive Tissue Technology, 5mm diameter, 45cm length, Curved",
+    "Diameter": 5,
+    "Length": 45,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "HAR9F",
+    "Description": "HARMONIC FOCUS\u2122+ Shears, 9cm length, Curved",
+    "Diameter": null,
+    "Length": 9,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "HAR17F",
+    "Description": "HARMONIC FOCUS\u2122+ Long Shears, 17cm length, Curved",
+    "Diameter": null,
+    "Length": 17,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "HDH05",
+    "Description": "5mm 32cm Hook",
+    "Diameter": 5,
+    "Length": 32,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "NSLX120L",
+    "Description": "ENSEAL\u2122 X1 Large Jaw",
+    "Diameter": 13,
+    "Length": 200,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "NSLX125C",
+    "Description": "ENSEAL\u2122 X1 Curved Tissue Sealers",
+    "Diameter": 5,
+    "Length": 250,
+    "Packing unit": "3 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "NSLX137C",
+    "Description": "ENSEAL\u2122 X1 Curved Tissue Sealers",
+    "Diameter": 5,
+    "Length": 370,
+    "Packing unit": "3 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "NSLX145C",
+    "Description": "ENSEAL\u2122 X1 Curved Tissue Sealers",
+    "Diameter": 5,
+    "Length": 450,
+    "Packing unit": "3 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "NSLX125S",
+    "Description": "ENSEAL\u2122 X1 Straight Jaw",
+    "Diameter": 5,
+    "Length": 250,
+    "Packing unit": "3 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "NSLX137S",
+    "Description": "ENSEAL\u2122 X1 Straight Jaw",
+    "Diameter": 5,
+    "Length": 370,
+    "Packing unit": "3 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "NSLG2C35A",
+    "Description": "ENSEAL\u2122 G2 Articulating Tissue Sealers",
+    "Diameter": 5,
+    "Length": 350,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "NSLG2C45A",
+    "Description": "ENSEAL\u2122 G2 Articulating Tissue Sealers",
+    "Diameter": 5,
+    "Length": 450,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "NSLG2S35A",
+    "Description": "ENSEAL\u2122 G2 Articulating Tissue Sealers",
+    "Diameter": 5,
+    "Length": 350,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "NSLG2S45A",
+    "Description": "ENSEAL\u2122 G2 Articulating Tissue Sealers",
+    "Diameter": 5,
+    "Length": 450,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "ETRI0314H",
+    "Description": "ENSEAL\u2122 Trio Tissue Sealers",
+    "Diameter": 5,
+    "Length": 140,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "ETRI0325H",
+    "Description": "ENSEAL\u2122 Trio Tissue Sealers",
+    "Diameter": 5,
+    "Length": 250,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "ETRI0335H",
+    "Description": "ENSEAL\u2122 Trio Tissue Sealers",
+    "Diameter": 5,
+    "Length": 350,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "ETRI0345H",
+    "Description": "ENSEAL\u2122 Trio Tissue Sealers",
+    "Diameter": 5,
+    "Length": 450,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "NSEAL514RH",
+    "Description": "ENSEAL\u2122 Round Tip Tissue Sealers",
+    "Diameter": 5,
+    "Length": 140,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "NSEAL525RH",
+    "Description": "ENSEAL\u2122 Round Tip Tissue Sealers",
+    "Diameter": 5,
+    "Length": 250,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "NSEAL535RH",
+    "Description": "ENSEAL\u2122 Round Tip Tissue Sealers",
+    "Diameter": 5,
+    "Length": 350,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "NSEAL545RH",
+    "Description": "ENSEAL\u2122 Round Tip Tissue Sealers",
+    "Diameter": 5,
+    "Length": 450,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "0019",
+    "Description": "Curved Standard Pencils 33cm",
+    "Diameter": null,
+    "Length": 33,
+    "Packing unit": "6",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "0019L",
+    "Description": "Curved Standard Pencils 45cm",
+    "Diameter": null,
+    "Length": 45,
+    "Packing unit": "6",
+    "Meril_code": "STC9500"
+  },
+  {
+    "Article_Number": "0020",
+    "Description": "L-Hook Standard Pencils 33cm",
+    "Diameter": null,
+    "Length": 33,
+    "Packing unit": "6",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "0020L",
+    "Description": "L-Hook Standard Pencils 45cm",
+    "Diameter": null,
+    "Length": 45,
+    "Packing unit": "6",
+    "Meril_code": "STC9500"
+  },
+  {
+    "Article_Number": "0021",
+    "Description": "J-Hook Standard Pencils 33cm",
+    "Diameter": null,
+    "Length": 33,
+    "Packing unit": "6",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "0021L",
+    "Description": "J-Hook Standard Pencils 45cm",
+    "Diameter": null,
+    "Length": 45,
+    "Packing unit": "6",
+    "Meril_code": "STC9500"
+  },
+  {
+    "Article_Number": "0022",
+    "Description": "Needle Standard Pencils 33cm",
+    "Diameter": null,
+    "Length": 33,
+    "Packing unit": "6",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "0024",
+    "Description": "Ball Standard Pencils 33cm",
+    "Diameter": null,
+    "Length": 33,
+    "Packing unit": "6",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "0100",
+    "Description": "L-Wire Standard Pencils 33cm",
+    "Diameter": null,
+    "Length": 33,
+    "Packing unit": "6",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "0100L",
+    "Description": "L-Wire Standard Pencils 45cm",
+    "Diameter": null,
+    "Length": 45,
+    "Packing unit": "6",
+    "Meril_code": "STC9500"
+  },
+  {
+    "Article_Number": "EPS01",
+    "Description": "5mm 34cm Hook",
+    "Diameter": 5,
+    "Length": 34,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "EPS02",
+    "Description": "5mm 34cm Spatula",
+    "Diameter": 5,
+    "Length": 34,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "EPS03",
+    "Description": "5mm 34cm Right angle",
+    "Diameter": 5,
+    "Length": 34,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "EPS04",
+    "Description": "5mm 34cm Curved dissector",
+    "Diameter": 5,
+    "Length": 34,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "EPS05",
+    "Description": "5mm 29cm Hook",
+    "Diameter": 5,
+    "Length": 29,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "EPS06",
+    "Description": "5mm 29cm Spatula",
+    "Diameter": 5,
+    "Length": 29,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "EPS07",
+    "Description": "5mm 29cm Right angle",
+    "Diameter": 5,
+    "Length": 29,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "0410",
+    "Description": "LLETZ Loop 10 x 7 mm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "0420",
+    "Description": "LLETZ Loop 10 x 5 mm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "0430",
+    "Description": "LLETZ Loop 15 x 6 mm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "0440",
+    "Description": "LLETZ Loop 20 x 10 mm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "0450",
+    "Description": "LLETZ Loop 10 x 10 mm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "0460",
+    "Description": "LLETZ Loop 15 x 12 mm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "0470",
+    "Description": "LLETZ Loop 20 x 12 mm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "0480",
+    "Description": "LLETZ Loop 20 x 15 mm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "0490",
+    "Description": "LLETZ Loop 20 x 8 mm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PML",
+    "Description": "Square 12\" x 12\" (30cm x 30cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "PPM3030"
+  },
+  {
+    "Article_Number": "PMLK",
+    "Description": "Large pre-shaped keyhole 2.4\" x 5.4\" (6.1cm x 13.7cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PMSK",
+    "Description": "Small pre-shaped keyhole 1.8\" x 4.0\" (4.6cm x 10.2cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PMH",
+    "Description": "Square 6\" x 6\" (15cm x 15cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "PPM1515"
+  },
+  {
+    "Article_Number": "SPMH",
+    "Description": "Square 6\" x 6\" (15cm x 15cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "PPM1515"
+  },
+  {
+    "Article_Number": "UMM3",
+    "Description": "Square 6\" x 6\" (15cm x 15cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "PPM1515"
+  },
+  {
+    "Article_Number": "UMS3",
+    "Description": "Rectangle 2.4\" x 4.3\" (6cm x 11cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "PPM611"
+  },
+  {
+    "Article_Number": "PCM611",
+    "Description": "Polypropylene+Polyglecaprone Partially absorbable monofilament knitted COMPOSITE MESH SIZE 6CM X 11CM",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "PPM611"
+  },
+  {
+    "Article_Number": "PMLK",
+    "Description": "Large pre-shaped keyhole 2.4\" x 5.4\" (6.1cm x 13.7cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PML",
+    "Description": "Square 12\" x 12\" (30cm x 30cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PPG40 8935",
+    "Description": "POLYPROPYLENE Blue 4-0 X 90-17.5MM 1/2 Circle Taper Cut Double needle  Pledgets",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL"
+  },
+  {
+    "Article_Number": "PPG50 8710",
+    "Description": "POLYPROPYLENE Blue 5-0 X 75-13MM 1/2 Circle Round Body Double  Needle",
+    "Diameter": null,
+    "Length": 75,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL"
+  },
+  {
+    "Article_Number": "PPG60 8207",
+    "Description": "POLYPROPYLENE Blue 6-0 X60-10MM 1/2 Circle Round body Double  Needle ",
+    "Diameter": null,
+    "Length": 60,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL"
+  },
+  {
+    "Article_Number": "PPG70 8270SR",
+    "Description": "POLYPROPYLENE Blue 7-0X60-09MM 1/2 Circle round body Double  Needle ",
+    "Diameter": null,
+    "Length": 60,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL"
+  },
+  {
+    "Article_Number": "PPL40 8935",
+    "Description": "POLYPROPYLENE BU 4-0 X 90-17.5MM HCTC DOUBLE NEEDLE ",
+    "Diameter": null,
+    "Length": 90,
+    "Packing unit": "N/A",
+    "Meril_code": "PPL40 8935"
+  },
+  {
+    "Article_Number": "PPL50 8710",
+    "Description": "POLYPROPYLENE BU 5-0 X 75-13MM 1/2 CIRCLE ROUND BODY  DOUBLE NEEDLE ",
+    "Diameter": null,
+    "Length": 75,
+    "Packing unit": "N/A",
+    "Meril_code": "PPL50 8710"
+  },
+  {
+    "Article_Number": "PSHM6",
+    "Description": "Medium 7.5cm 4.5cm x 10cm 1.9cm x 1.3cm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "UPA37615",
+    "Description": "Rectangle 7.6cm x 15cm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "UPA3030",
+    "Description": "Square 30cm x 30cm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "PEM3D3030"
+  },
+  {
+    "Article_Number": "PCDB1",
+    "Description": "Rectangle 2\" x 4\" (5.1cm x 10.2cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PCDD1",
+    "Description": "Rectangle 4\" x 8\" (10.2cm x 20.3cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PCDG1",
+    "Description": "Oval 6\" x 8\" (15.2cm x 20.3cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PCDH1",
+    "Description": "Oval 8\" x 10\" (20.3cm x 25.4cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PCDJ1",
+    "Description": "Rectangle 8\" x 12\" (20.3cm x 30.5cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PCDL1",
+    "Description": "Square 12\" x 12\" (30.5cm x 30.5cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PCDM1",
+    "Description": "Square 6\" x 6\" (15.2cm x 15.2cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PCDN1",
+    "Description": "Oval 4\" x 6\" (10.2cm x 15.2cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PCDR1",
+    "Description": "Rectangle 3\" x 6\" (7.6cm x 15.2cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PCDT1",
+    "Description": "Oval 10\" x 13\" (25.4cm x 33.0cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PCDW1",
+    "Description": "Rectangle 10\" x 14\" (25.4cm x 35.6cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "VKML",
+    "Description": "Knitted 12\" x 12\" (30cm x 30cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "APGN30 3030"
+  },
+  {
+    "Article_Number": "VKMM",
+    "Description": "Knitted 6\" x 6\" (15cm x 15cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "APGN30 611"
+  },
+  {
+    "Article_Number": "VWML",
+    "Description": "Woven 12\" x 12\" (30cm x 30cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "APGN30 3030"
+  },
+  {
+    "Article_Number": "VWMM",
+    "Description": "Woven 6\" x 6\" (15cm x 15cm)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "APGN30 611"
+  },
+  {
+    "Article_Number": "STRAP12",
+    "Description": "5mm single use device with 12 absorbable straps",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "STRAP25",
+    "Description": "5mm single use device with 25 absorbable straps",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "OPSTRAP20",
+    "Description": "Single use device with 20 absorbable straps",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "OPHY1010",
+    "Description": "Flexible Composite Mesh Device \u22643cm 10cm \"ROUND\"",
+    "Diameter": 30,
+    "Length": 10,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "OPHY1215",
+    "Description": "Flexible Composite Mesh Device 3cm \u2013 5cm 12cm x 15cm",
+    "Diameter": 30,
+    "Length": 15,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "OPHY1520",
+    "Description": "Flexible Composite Mesh Device 3cm \u2013 \u22646cm 15cm x 20cm",
+    "Diameter": 30,
+    "Length": 20,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "OPHY1525",
+    "Description": "Flexible Composite Mesh Device <3cm \u2013 \u22646cm 15cm x 25cm",
+    "Diameter": 30,
+    "Length": 25,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "OPHY2030",
+    "Description": "Flexible Composite Mesh Device 6cm \u2013 10cm 20cm x 30cm",
+    "Diameter": 30,
+    "Length": 30,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "OPHY2536",
+    "Description": "Flexible Composite Mesh Device \u226510cm \u2013 \u226419cm 25cm x 36cm",
+    "Diameter": 30,
+    "Length": 36,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "EL5ML",
+    "Description": "LIGAMAX\u2122 5 Endoscopic Clip Applier",
+    "Diameter": 5,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "ER320",
+    "Description": "10mm LIGACLIP\u2122 Endoscopic Rotating Multiple-Clip Applier",
+    "Diameter": 10,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "ER420",
+    "Description": "12mm LIGACLIP\u2122 Endoscopic Rotating Multiple-Clip Applier",
+    "Diameter": 12,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "EL214",
+    "Description": "LIGACLIP\u2122 Endoscopic Clip Applier",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "EL314",
+    "Description": "LIGACLIP\u2122 Endoscopic Clip Applier",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "EL414",
+    "Description": "LIGACLIP\u2122 Endoscopic Clip Applier",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "MCS20",
+    "Description": "LIGACLIP\u2122 Multi-Clip Appliers (MCA)",
+    "Diameter": 9.5,
+    "Length": 238.75,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "MSM20",
+    "Description": "LIGACLIP\u2122 Multi-Clip Appliers (MCA)",
+    "Diameter": 9.5,
+    "Length": 238.75,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "MCM20",
+    "Description": "LIGACLIP\u2122 Multi-Clip Appliers (MCA)",
+    "Diameter": null,
+    "Length": 280,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "MCM30",
+    "Description": "LIGACLIP\u2122 Multi-Clip Appliers (MCA)",
+    "Diameter": null,
+    "Length": 280,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "MCL20",
+    "Description": "LIGACLIP\u2122 Multi-Clip Appliers (MCA)",
+    "Diameter": null,
+    "Length": 330,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LX105",
+    "Description": "LIGACLIP\u2122 Multi-Patient Single-Clip Applier - Blue",
+    "Diameter": null,
+    "Length": 146.05,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LX107",
+    "Description": "LIGACLIP\u2122 Multi-Patient Single-Clip Applier - Blue",
+    "Diameter": null,
+    "Length": 190.5,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LX110",
+    "Description": "LIGACLIP\u2122 Multi-Patient Single-Clip Applier - Blue",
+    "Diameter": null,
+    "Length": 267,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LX130",
+    "Description": "LIGACLIP\u2122 Multi-Patient Single-Clip Applier - Blue",
+    "Diameter": null,
+    "Length": 267,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LX205",
+    "Description": "LIGACLIP\u2122 Multi-Patient Single-Clip Applier - Silver, Length: 5 3/4\"",
+    "Diameter": null,
+    "Length": 14.6,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LX207",
+    "Description": "LIGACLIP\u2122 Multi-Patient Single-Clip Applier - Silver, Length: 7 1/2\"",
+    "Diameter": null,
+    "Length": 19.1,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LX210",
+    "Description": "LIGACLIP\u2122 Multi-Patient Single-Clip Applier - Silver, Length: 10 1/2\"",
+    "Diameter": null,
+    "Length": 26.7,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LX220",
+    "Description": "LIGACLIP\u2122 Multi-Patient Single-Clip Applier - Silver, Length: 10 1/2\"",
+    "Diameter": null,
+    "Length": 26.7,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LX230",
+    "Description": "LIGACLIP\u2122 Multi-Patient Single-Clip Applier - Silver, Length: 10 1/2\"",
+    "Diameter": null,
+    "Length": 26.7,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LX307",
+    "Description": "LIGACLIP\u2122 Multi-Patient Single-Clip Applier - Green, Length: 7 1/2\"",
+    "Diameter": null,
+    "Length": 19.1,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LX310",
+    "Description": "LIGACLIP\u2122 Multi-Patient Single-Clip Applier - Green, Length: 10 1/2\"",
+    "Diameter": null,
+    "Length": 26.7,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LX320",
+    "Description": "LIGACLIP\u2122 Multi-Patient Single-Clip Applier - Green, Length: 10 1/2\"",
+    "Diameter": null,
+    "Length": 26.7,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LX407",
+    "Description": "LIGACLIP\u2122 Multi-Patient Single-Clip Applier - Yellow, Length: 7 1/2\"",
+    "Diameter": null,
+    "Length": 19.1,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LX410",
+    "Description": "LIGACLIP\u2122 Multi-Patient Single-Clip Applier - Yellow, Length: 10 1/2\"",
+    "Diameter": null,
+    "Length": 26.7,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LX420",
+    "Description": "LIGACLIP\u2122 Multi-Patient Single-Clip Applier - Yellow, Length: 10 1/2\"",
+    "Diameter": null,
+    "Length": 26.7,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LX430",
+    "Description": "LIGACLIP\u2122 Multi-Patient Single-Clip Applier - Yellow, Length: 10 1/2\"",
+    "Diameter": null,
+    "Length": 26.7,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LC800",
+    "Description": "LIGACLIP \u2122 Ligating Clip Cartridge Base",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LT100",
+    "Description": "LIGACLIP\u2122 EXTRA Ligating Clips Open single Blue Small 6",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "MLT-100"
+  },
+  {
+    "Article_Number": "LT102",
+    "Description": "LIGACLIP\u2122 EXTRA Ligating Clips Open single Blue Small 20",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "15 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LT200",
+    "Description": "LIGACLIP\u2122 EXTRA Ligating Clips Open/endo Silver Medium 6",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "MLT-200"
+  },
+  {
+    "Article_Number": "LT202",
+    "Description": "LIGACLIP\u2122 EXTRA Ligating Clips Open/endo Silver Medium 20",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "15 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LT300",
+    "Description": "LIGACLIP\u2122 EXTRA Ligating Clips Open/endo Green Medium/Large 6",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "18 per box",
+    "Meril_code": "MLT-300"
+  },
+  {
+    "Article_Number": "LT400",
+    "Description": "LIGACLIP\u2122 EXTRA Ligating Clips Open/endo Yellow Large 6",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "18 per box",
+    "Meril_code": "MLT-400"
+  },
+  {
+    "Article_Number": "LXMC13",
+    "Description": "LINX Reflux Management Device, Titanium, 13 beads",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LXMC14",
+    "Description": "LINX Reflux Management Device, Titanium, 14 beads",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LXMC15",
+    "Description": "LINX Reflux Management Device, Titanium, 15 beads",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LXMC16",
+    "Description": "LINX Reflux Management Device, Titanium, 16 beads",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LXMC17",
+    "Description": "LINX Reflux Management Device, Titanium, 17 beads",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LST",
+    "Description": "Laparoscopic esophagus sizing tool for use with LINX Reflux Management System (box of 5 single use disposable devices, individually packaged.)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "5 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "NWSR25",
+    "Description": "NEUWAVE\u2122 SR Probe, 25cm, 13ga",
+    "Diameter": 13,
+    "Length": 25,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PR15",
+    "Description": "NEUWAVE\u2122 PR Probe, 15cm, 17ga",
+    "Diameter": 17,
+    "Length": 15,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PR20",
+    "Description": "NEUWAVE\u2122 PR Probe, 20cm, 17ga",
+    "Diameter": 17,
+    "Length": 20,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PR15XT",
+    "Description": "NEUWAVE\u2122 PR XT Probe, 15cm, 15ga",
+    "Diameter": 15,
+    "Length": 15,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PR20XT",
+    "Description": "NEUWAVE\u2122 PR XT Probe, 20cm, 15ga",
+    "Diameter": 15,
+    "Length": 20,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LK15",
+    "Description": "NEUWAVE\u2122 LK Probe, 15cm, 17ga",
+    "Diameter": 17,
+    "Length": 15,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LK20",
+    "Description": "NEUWAVE\u2122 LK Probe, 20cm, 17ga",
+    "Diameter": 17,
+    "Length": 20,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LK15XT",
+    "Description": "NEUWAVE\u2122 LK XT Probe, 15CM, 15GA",
+    "Diameter": null,
+    "Length": 15,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LK20XT",
+    "Description": "NEUWAVE\u2122 LK XT Probe, 20CM, 15GA",
+    "Diameter": null,
+    "Length": 20,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LN15",
+    "Description": "NEUWAVE\u2122 LN Probe, 15CM, 17GA",
+    "Diameter": null,
+    "Length": 15,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "LN20",
+    "Description": "NEUWAVE\u2122 LN Probe, 20CM, 17GA",
+    "Diameter": null,
+    "Length": 20,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PRS15",
+    "Description": "NEUWAVE\u2122 Open Surgical PR Probe, 15CM, 15GA to 17GA, Tapered (2.9M CABLE)",
+    "Diameter": null,
+    "Length": 15,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PRS35",
+    "Description": "NEUWAVE\u2122 Lap Surgical PR Probe, 35CM, 11GA to 13GA, Tapered (2.9 M CABLE)",
+    "Diameter": null,
+    "Length": 35,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "ECH60C",
+    "Description": "ECHELON\u2122 3000 Powered 60mm Stapler, 280mm Shaft Length, Yes Articulation, Maximum Firings 12, 3 per box",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "MALS60"
+  },
+  {
+    "Article_Number": "ECH60S",
+    "Description": "ECHELON\u2122 3000 Powered 60mm Stapler, 340mm Shaft Length, Yes Articulation, Maximum Firings 12, 3 per box",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "MALS60"
+  },
+  {
+    "Article_Number": "ECH60L",
+    "Description": "ECHELON\u2122 3000 Powered 60mm Stapler, 440mm Shaft Length, Yes Articulation, Maximum Firings 12, 3 per box",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "MALS60"
+  },
+  {
+    "Article_Number": "ECH45C",
+    "Description": "ECHELON\u2122 3000 Powered 45mm Stapler, 280mm Shaft Length, Yes Articulation, Maximum Firings 12, 3 per box",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "MALS45"
+  },
+  {
+    "Article_Number": "ECH45S",
+    "Description": "ECHELON\u2122 3000 Powered 45mm Stapler, 340mm Shaft Length, Yes Articulation, Maximum Firings 12, 3 per box",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "MALS45"
+  },
+  {
+    "Article_Number": "ECH45L",
+    "Description": "ECHELON\u2122 3000 Powered 45mm Stapler, 440mm Shaft Length, Yes Articulation, Maximum Firings 12, 3 per box",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "MALS45"
+  },
+  {
+    "Article_Number": "PCEE60A",
+    "Description": "ECHELON\u2122+ Powered 60mm Stapler, 280mm Shaft Length, Yes Articulation, Maximum Firings 12, 3 per box",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "MALS60"
+  },
+  {
+    "Article_Number": "PSEE60A",
+    "Description": "ECHELON\u2122+ Powered 60mm Stapler, 340mm Shaft Length, Yes Articulation, Maximum Firings 12, 3 per box",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "MALS60"
+  },
+  {
+    "Article_Number": "PLEE60A",
+    "Description": "ECHELON\u2122+ Powered 60mm Stapler, 440mm Shaft Length, Yes Articulation, Maximum Firings 12, 3 per box",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "MALS60"
+  },
+  {
+    "Article_Number": "PCEE45A",
+    "Description": "ECHELON\u2122+ Powered 45mm Stapler, 280mm Shaft Length, Yes Articulation, Maximum Firings 12, 3 per box",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "MALS45"
+  },
+  {
+    "Article_Number": "PSEE45A",
+    "Description": "ECHELON\u2122+ Powered 45mm Stapler, 340mm Shaft Length, Yes Articulation, Maximum Firings 12, 3 per box",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "MALS45"
+  },
+  {
+    "Article_Number": "PLEE45A",
+    "Description": "ECHELON\u2122+ Powered 45mm Stapler, 440mm Shaft Length, Yes Articulation, Maximum Firings 12, 3 per box",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "MALS45"
+  },
+  {
+    "Article_Number": "SC60A",
+    "Description": "ECHELON FLEX\u2122 ENDOPATH\u2122 60mm Stapler",
+    "Diameter": 60,
+    "Length": 280,
+    "Packing unit": "3",
+    "Meril_code": "MCS-32"
+  },
+  {
+    "Article_Number": "ECHELON FLEX\u2122 ENDOPATH\u2122 45mm Stapler SC45A",
+    "Description": "ECHELON FLEX\u2122 ENDOPATH\u2122 45mm Stapler",
+    "Diameter": 45,
+    "Length": 280,
+    "Packing unit": "3",
+    "Meril_code": "MCS-29"
+  },
+  {
+    "Article_Number": "GST45W",
+    "Description": "ECHELON 60mm Reload with Gripping Surface Technology",
+    "Diameter": 60,
+    "Length": null,
+    "Packing unit": "12",
+    "Meril_code": "ANYL20 3336"
+  },
+  {
+    "Article_Number": "GST45B",
+    "Description": "ECHELON 60mm Reload with Gripping Surface Technology",
+    "Diameter": 60,
+    "Length": null,
+    "Packing unit": "12",
+    "Meril_code": "ANYL20 3336"
+  },
+  {
+    "Article_Number": "GST45D",
+    "Description": "ECHELON 60mm Reload with Gripping Surface Technology",
+    "Diameter": 60,
+    "Length": null,
+    "Packing unit": "12",
+    "Meril_code": "ANYL20 3336"
+  },
+  {
+    "Article_Number": "FTEA-00300",
+    "Description": "LAPROSCOPIC APPLICATOR for Medium-Large Titanium clip",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "ELR05",
+    "Description": "DISPOSABLE BLADELESS TROCAR - 05 MM diameter 100mm length",
+    "Diameter": 5,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "MNK-10",
+    "Description": "DISPOSABLE BLADELESS OPTICAL TROCAR 10 MM diameter 95mm length",
+    "Diameter": 10,
+    "Length": 95,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "MNK-12",
+    "Description": "DISPOSABLE BLADELESS OPTICAL TROCAR 12 MM diameter 95mm length",
+    "Diameter": 12,
+    "Length": 95,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "MNK-15",
+    "Description": "DISPOSABLE BLADELESS OPTICAL TROCAR 15 MM diameter 110mm length",
+    "Diameter": 15,
+    "Length": 110,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "MALS60",
+    "Description": "AUTO LINEAR STAPLER 60mm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "MIS-29",
+    "Description": "DISPOSABLE CIRCULAR STAPLER 29MM",
+    "Diameter": 29,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "MCS-29"
+  },
+  {
+    "Article_Number": "VASECR35",
+    "Description": "ENDOPATH ECHELON\u2122 Vascular White Reload for Advanced Placement Tip 35mm",
+    "Diameter": 35,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "MEC45-280"
+  },
+  {
+    "Article_Number": "ECR60M",
+    "Description": "ECHELON 60mm Gray Reload - 6 Mesentery/thin 2.0mm .75mm",
+    "Diameter": 60,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "MEC60-280"
+  },
+  {
+    "Article_Number": "ECR45M",
+    "Description": "ECHELON 45mm Gray Reload - 6 Mesentery/thin 2.0mm .75mm",
+    "Diameter": 45,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "MEC45-340"
+  },
+  {
+    "Article_Number": "TR45W",
+    "Description": "ENDOPATH\u2122 ETS 45mm Linear Cutters - 6 Vascular/thin 2.5mm 1.0mm",
+    "Diameter": 45,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "MEC60-340"
+  },
+  {
+    "Article_Number": "CDH23P",
+    "Description": "ECHELON CIRCULAR\u2122 Powered Stapler",
+    "Diameter": 23,
+    "Length": 24,
+    "Packing unit": "3 per box",
+    "Meril_code": "MCS-21"
+  },
+  {
+    "Article_Number": "CDH25P",
+    "Description": "ECHELON CIRCULAR\u2122 Powered Stapler",
+    "Diameter": 25,
+    "Length": 24,
+    "Packing unit": "3 per box",
+    "Meril_code": "MCS-25"
+  },
+  {
+    "Article_Number": "CDH29P",
+    "Description": "ECHELON CIRCULAR\u2122 Powered Stapler",
+    "Diameter": 29,
+    "Length": 24,
+    "Packing unit": "3 per box",
+    "Meril_code": "MCS-29"
+  },
+  {
+    "Article_Number": "CDH31P",
+    "Description": "ECHELON CIRCULAR\u2122 Powered Stapler",
+    "Diameter": 31,
+    "Length": 24,
+    "Packing unit": "3 per box",
+    "Meril_code": "MCS-31R3"
+  },
+  {
+    "Article_Number": "ECS21B",
+    "Description": "ETHICON\u2122 Circular Stapler",
+    "Diameter": 21,
+    "Length": 25,
+    "Packing unit": "3 per box",
+    "Meril_code": "MCS-21"
+  },
+  {
+    "Article_Number": "ECS25B",
+    "Description": "ETHICON\u2122 Circular Stapler",
+    "Diameter": 25,
+    "Length": 25,
+    "Packing unit": "3 per box",
+    "Meril_code": "MCS-25"
+  },
+  {
+    "Article_Number": "ECS29B",
+    "Description": "ETHICON\u2122 Circular Stapler",
+    "Diameter": 29,
+    "Length": 25,
+    "Packing unit": "3 per box",
+    "Meril_code": "MCS-29"
+  },
+  {
+    "Article_Number": "ECS33B",
+    "Description": "ETHICON\u2122 Circular Stapler",
+    "Diameter": 33,
+    "Length": 25,
+    "Packing unit": "3 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "CS23",
+    "Description": "Bowel Sizer for Ethicon Circular Staplers, 23mm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "CS31",
+    "Description": "Bowel Sizer for Ethicon Circular Staplers, 31mm",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "CS25",
+    "Description": "Bowel sizers for the Ethicon Circular Staplers, the set includes one each of a 25mm, 29mm, and 33mm sizer",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PPL01 883",
+    "Description": "POLYPROPYLENE Blue 1 X 100-45MM 1/2 Circle Reverse Cutting ",
+    "Diameter": null,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL01 883"
+  },
+  {
+    "Article_Number": "PPL01 840",
+    "Description": "POLYPROPYLENE Blue 1 X 70-30MM 1/2 Circle Round Body ",
+    "Diameter": null,
+    "Length": 70,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL01 840"
+  },
+  {
+    "Article_Number": "PPL01 843",
+    "Description": "POLYPROPYLENE Blue 1 X 70-40MM 1/2 Circle Round Body ",
+    "Diameter": null,
+    "Length": 70,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL01 843"
+  },
+  {
+    "Article_Number": "PPL20 844",
+    "Description": "POLYPROPYLENE Blue 2-0 X 90-30MM 1/2 Circle Round Body ",
+    "Diameter": null,
+    "Length": 90,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL20 844"
+  },
+  {
+    "Article_Number": "PPL30 018",
+    "Description": "POLYPROPYLENE Blue 3-0 X 70-22MM 3/8 Circle Cutting ",
+    "Diameter": null,
+    "Length": 70,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL30 018"
+  },
+  {
+    "Article_Number": "PPL60 8307BLG",
+    "Description": "POLYPROPYLENE Blue 6-0X90-13MM 3/8 Circle Round Body Double Needle V-Black Needle ",
+    "Diameter": null,
+    "Length": 90,
+    "Packing unit": "N/A",
+    "Meril_code": "PPL60 8307BLG"
+  },
+  {
+    "Article_Number": "PPL50 8205",
+    "Description": "POLYPROPYLENE Blue 5-0 X 60-13MM 1/2 Circle Round Body Double  Needle ",
+    "Diameter": null,
+    "Length": 60,
+    "Packing unit": "N/A",
+    "Meril_code": "PPL50 8205"
+  },
+  {
+    "Article_Number": "GLC60",
+    "Description": "60mm Linear Cutter with 2.0mm selectable closed staple height, 41.5mm shaft length, 8 staples per firing.",
+    "Diameter": null,
+    "Length": 60,
+    "Packing unit": "3 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "GLC80",
+    "Description": "80mm Linear Cutter with 2.0mm selectable closed staple height, 41.5mm shaft length, 8 staples per firing.",
+    "Diameter": null,
+    "Length": 80,
+    "Packing unit": "3 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "GLC100",
+    "Description": "100mm Linear Cutter with 2.0mm selectable closed staple height, 41.5mm shaft length, 8 staples per firing.",
+    "Diameter": null,
+    "Length": 100,
+    "Packing unit": "3 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "NTLC55",
+    "Description": "55mm Linear Cutter with selectable closed staple heights of 1.5mm, 1.8mm, 2.0mm.",
+    "Diameter": null,
+    "Length": 55,
+    "Packing unit": "3 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "NTLC75",
+    "Description": "75mm Linear Cutter with selectable closed staple heights of 1.5mm, 1.8mm, 2.0mm.",
+    "Diameter": null,
+    "Length": 75,
+    "Packing unit": "3 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SR55",
+    "Description": "55mm Linear Cutter Reload with 6 staple rows and selectable closed staple heights.",
+    "Diameter": null,
+    "Length": 55,
+    "Packing unit": "12",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SR75",
+    "Description": "75mm Linear Cutter Reload with 6 staple rows and selectable closed staple heights.",
+    "Diameter": null,
+    "Length": 75,
+    "Packing unit": "12",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PPL01 834",
+    "Description": "POLYPROPYLENE BU 1 X 150-48MM 1/2 CIRCLE ROUND BODY  LOOP",
+    "Diameter": null,
+    "Length": 150,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL01 834"
+  },
+  {
+    "Article_Number": "PPL01 840",
+    "Description": "POLYPROPYLENE BU 1 X 70-30MM 1/2 CIRCLE ROUND BODY  ",
+    "Diameter": null,
+    "Length": 70,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL01 840"
+  },
+  {
+    "Article_Number": "PPL01 843",
+    "Description": "POLYPROPYLENE BU 1 X 70-40MM 1/2 CIRCLE ROUND BODY  ",
+    "Diameter": null,
+    "Length": 70,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL01 843"
+  },
+  {
+    "Article_Number": "PPL01 883",
+    "Description": "POLYPROPYLENE BU 1 X 100-45MM 1/2 CIRCLE REVERSE CUTTING  ",
+    "Diameter": null,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL01 883"
+  },
+  {
+    "Article_Number": "PPL10 830",
+    "Description": "POLYPROPYLENE BU 0 X 70-30MM 1/2 CIRCLE ROUND BODY  ",
+    "Diameter": null,
+    "Length": 70,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL10 830"
+  },
+  {
+    "Article_Number": "PPL10 846",
+    "Description": "POLYPROPYLENE BU 0 X 90-30MM 1/2 CIRCLE ROUND BODY  ",
+    "Diameter": null,
+    "Length": 90,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL10 846"
+  },
+  {
+    "Article_Number": "PPL20 844",
+    "Description": "POLYPROPYLENE BU 2-0 X 90-30MM 1/2 CIRCLE ROUND BODY  ",
+    "Diameter": null,
+    "Length": 90,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL20 844"
+  },
+  {
+    "Article_Number": "PPL30 018",
+    "Description": "POLYPROPYLENE BU 3-0 X 70-22MM 3/8 CIRCLE CUTTING ",
+    "Diameter": null,
+    "Length": 70,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL30 018"
+  },
+  {
+    "Article_Number": "PPL60 8307BLG",
+    "Description": "POLYPROPYLENE BU 6-0 X 90-13MM 3/8 CIRCLE ROUND BODY  DOUBLE NEEDLE ",
+    "Diameter": null,
+    "Length": 90,
+    "Packing unit": "N/A",
+    "Meril_code": "APXL05 646"
+  },
+  {
+    "Article_Number": "PPL01 840",
+    "Description": "POLYPROPYLENE Blue 1 X 70-30MM 1/2 Circle Round Body",
+    "Diameter": null,
+    "Length": 70,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL01 840"
+  },
+  {
+    "Article_Number": "PPL01 843",
+    "Description": "POLYPROPYLENE Blue 1 X 70-40MM 1/2 Circle Round Body",
+    "Diameter": null,
+    "Length": 70,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL01 843"
+  },
+  {
+    "Article_Number": "PPL01 883",
+    "Description": "POLYPROPYLENE Blue 1 X 100-45MM 1/2 Circle Reverse Cutting",
+    "Diameter": null,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL01 883"
+  },
+  {
+    "Article_Number": "PPL10 846",
+    "Description": "POLYPROPYLENE Blue 0 X 90-30MM 1/2 Circle Round Body",
+    "Diameter": null,
+    "Length": 90,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL10 846"
+  },
+  {
+    "Article_Number": "PPL20 844",
+    "Description": "POLYPROPYLENE Blue 2-0 X 90-30MM 1/2 Circle Round Body",
+    "Diameter": null,
+    "Length": 90,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL20 844"
+  },
+  {
+    "Article_Number": "PPL30 018",
+    "Description": "POLYPROPYLENE Blue 3-0 X 70-22MM 3/8 Circle Cutting",
+    "Diameter": null,
+    "Length": 70,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL30 018"
+  },
+  {
+    "Article_Number": "PPL40 846",
+    "Description": "POLYPROPYLENE Blue 4-0 X 90-30MM 1/2 Circle Round Body",
+    "Diameter": null,
+    "Length": 90,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL40 846"
+  },
+  {
+    "Article_Number": "PPL50 8205",
+    "Description": "POLYPROPYLENE Blue 5-0 X 60-13MM 1/2 Circle Round Body Double Needle",
+    "Diameter": null,
+    "Length": 60,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL50 8205"
+  },
+  {
+    "Article_Number": "PPL60 872",
+    "Description": "POLYPROPYLENE Blue 6-0 X 60-9MM 3/8 Circle Round Body Double Needle",
+    "Diameter": null,
+    "Length": 60,
+    "Packing unit": "N/A",
+    "Meril_code": "APPL60 872"
+  },
+  {
+    "Article_Number": "ELR10",
+    "Description": "DISPOSABLE BLADELESS TROCAR - 10 MM diameter 100mm length",
+    "Diameter": 10,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "ELR12",
+    "Description": "DISPOSABLE BLADELESS TROCAR - 12MM diameter 100mm length",
+    "Diameter": 12,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "ELR15",
+    "Description": "DISPOSABLE BLADELESS TROCAR - 15MM diameter, 100mm length",
+    "Diameter": 15,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PMM715",
+    "Description": "POLYPROPYLENE MESH (7.6CM X 15CM)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "PPM715"
+  },
+  {
+    "Article_Number": "PMM611",
+    "Description": "POLYPROPYLENE MESH (06CM X 11CM)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "PPM611"
+  },
+  {
+    "Article_Number": "PMM1015",
+    "Description": "POLYPROPYLENE MESH (10CM X 15CM)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "PPM1015"
+  },
+  {
+    "Article_Number": "PMM1215",
+    "Description": "POLYPROPYLENE MESH (12CM X 15CM)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "PPM1215"
+  },
+  {
+    "Article_Number": "PMM1515",
+    "Description": "POLYPROPYLENE MESH (15CM X 15CM)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "PPM1515"
+  },
+  {
+    "Article_Number": "PMM1520",
+    "Description": "POLYPROPYLENE MESH (15CM X 20CM)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "PPM1520"
+  },
+  {
+    "Article_Number": "TVTOML",
+    "Description": "GYNECARE TVT ABBREVO\u2122",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "TVTRL",
+    "Description": "GYNECARE TVT EXACT\u2122",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "GPSL",
+    "Description": "GYNECARE GYNEMESH\u2122 PS Nonabsorbable PROLENE\u2122 Soft Mesh",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1 per box",
+    "Meril_code": "PPM1015"
+  },
+  {
+    "Article_Number": "GPSXL3",
+    "Description": "GYNECARE GYNEMESH\u2122 PS Nonabsorbable PROLENE\u2122 Soft Mesh",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "PPM1515"
+  },
+  {
+    "Article_Number": "ARTY",
+    "Description": "ARTISYN\u2122 Y-Shaped Mesh",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "GPSXL3",
+    "Description": "GYNECARE GYNEMESH\u2122 PS Nonabsorbable PROLENE\u2122 Soft Mesh",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "3 per box",
+    "Meril_code": "PPM1515"
+  },
+  {
+    "Article_Number": "GPSL",
+    "Description": "GYNECARE GYNEMESH\u2122 PS Nonabsorbable PROLENE\u2122 Soft Mesh",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1 per box",
+    "Meril_code": "PPM1015"
+  },
+  {
+    "Article_Number": "ME4226",
+    "Description": "CHROMIC CATGUT 1 X 76-45MM 3/8 Circle Round Body ",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC01 4226"
+  },
+  {
+    "Article_Number": "ME4227",
+    "Description": "CHROMIC CATGUT 1 X 100-45MM 1/2 Circle Round Body ",
+    "Diameter": null,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC01 4227"
+  },
+  {
+    "Article_Number": "ME4248",
+    "Description": "CHROMIC CATGUT 1 X 100-50MM 1/2 Circle Round Body ",
+    "Diameter": null,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC01 4248"
+  },
+  {
+    "Article_Number": "ME4259",
+    "Description": "CHROMIC CATGUT 1 X 76-40MM 1/2 Circle Round Body ",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC10 4246"
+  },
+  {
+    "Article_Number": "ME4216",
+    "Description": "CHROMIC CATGUT 2-0 X 76-30MM 3/8 Circle Round Body ",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC20 4241"
+  },
+  {
+    "Article_Number": "ME4221",
+    "Description": "CHROMIC CATGUT 0 X 76-40MM 3/8 Circle Round Body ",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC10 4242"
+  },
+  {
+    "Article_Number": "ME4237HT",
+    "Description": "CHROMIC CATGUT 3-0 X 76-20MM 1/2 Circle Round Body With less Memory Tray",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC30 4237"
+  },
+  {
+    "Article_Number": "SXPP1A400",
+    "Description": "STRATAFIX\u2122 Symmetric PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 1/2 Circle, 48mm 1 Violet 18 45 12",
+    "Diameter": null,
+    "Length": "45",
+    "Packing unit": "12 per box",
+    "Meril_code": "ME4226"
+  },
+  {
+    "Article_Number": "SXPP1A404",
+    "Description": "STRATAFIX\u2122 Symmetric PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 1/2 Circle, 36mm 1 Violet 18 45 12",
+    "Diameter": null,
+    "Length": "45",
+    "Packing unit": "12 per box",
+    "Meril_code": "ME4201"
+  },
+  {
+    "Article_Number": "SXPP1A445",
+    "Description": "STRATAFIX\u2122 Symmetric PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 1/2 Circle, 48mm 1 Violet 24 60 12",
+    "Diameter": null,
+    "Length": "60",
+    "Packing unit": "12 per box",
+    "Meril_code": "ME4228NX"
+  },
+  {
+    "Article_Number": "SXPP1A401",
+    "Description": "STRATAFIX\u2122 Symmetric PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 1/2 Circle, 36mm 0 Violet 18 45 12",
+    "Diameter": null,
+    "Length": "45",
+    "Packing unit": "12 per box",
+    "Meril_code": "ME4242NX"
+  },
+  {
+    "Article_Number": "SXPP1A443",
+    "Description": "STRATAFIX\u2122 Symmetric PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 1/2 Circle, 36mm 1 Violet 24 60 12",
+    "Diameter": null,
+    "Length": "60",
+    "Packing unit": "12 per box",
+    "Meril_code": "ME4216"
+  },
+  {
+    "Article_Number": "SXPP1A405",
+    "Description": "STRATAFIX\u2122 Symmetric PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 1/2 Circle, 40mm 1 Violet 18 45 12",
+    "Diameter": null,
+    "Length": "45",
+    "Packing unit": "12 per box",
+    "Meril_code": "ME4245"
+  },
+  {
+    "Article_Number": "SXPP1A403",
+    "Description": "STRATAFIX\u2122 Symmetric PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 1/2 Circle, 36mm 2-0 Violet 18 45 12",
+    "Diameter": null,
+    "Length": "45",
+    "Packing unit": "12 per box",
+    "Meril_code": "ME4255"
+  },
+  {
+    "Article_Number": "SXPP1A402",
+    "Description": "STRATAFIX\u2122 Symmetric PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 1/2 Circle, 48mm 0 Violet 18 45 12",
+    "Diameter": null,
+    "Length": "45",
+    "Packing unit": "12 per box",
+    "Meril_code": "ME4246NX"
+  },
+  {
+    "Article_Number": "SXPP1A435",
+    "Description": "STRATAFIX\u2122 Symmetric PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 1/2 Circle, 36mm 1 Violet 12 30 12",
+    "Diameter": null,
+    "Length": "30",
+    "Packing unit": "12 per box",
+    "Meril_code": "ME4250"
+  },
+  {
+    "Article_Number": "SXPP1A425",
+    "Description": "STRATAFIX\u2122 Symmetric PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 1/2 Circle, 36mm 0 Violet 9 23 12",
+    "Diameter": null,
+    "Length": "23",
+    "Packing unit": "12 per box",
+    "Meril_code": "ME4259NX"
+  },
+  {
+    "Article_Number": "SXPP1A444",
+    "Description": "STRATAFIX\u2122 Symmetric PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 1/2 Circle, 40mm 1 Violet 24 60 12",
+    "Diameter": null,
+    "Length": "60",
+    "Packing unit": "12 per box",
+    "Meril_code": "ME4217"
+  },
+  {
+    "Article_Number": "SXPP1A433",
+    "Description": "STRATAFIX\u2122 Symmetric PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 1/2 Circle, 36mm 0 Violet 12 30 12",
+    "Diameter": null,
+    "Length": "30",
+    "Packing unit": "12 per box",
+    "Meril_code": "ME4258NX"
+  },
+  {
+    "Article_Number": "SXPP1A407",
+    "Description": "STRATAFIX\u2122 Symmetric PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 0 Violet 18 45",
+    "Diameter": null,
+    "Length": "45",
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "SXPP1A442",
+    "Description": "STRATAFIX\u2122 Symmetric PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 0 Violet 24 60",
+    "Diameter": null,
+    "Length": "60",
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXPP1A420",
+    "Description": "STRATAFIX\u2122 Symmetric PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 1 Violet 6 15",
+    "Diameter": null,
+    "Length": "15",
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXPP1A406",
+    "Description": "STRATAFIX\u2122 Symmetric PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 0 Violet 18 45",
+    "Diameter": null,
+    "Length": "45",
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "SXPP1A440",
+    "Description": "STRATAFIX\u2122 Symmetric PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 0 Violet 24 60",
+    "Diameter": null,
+    "Length": "60",
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXPP1A408",
+    "Description": "STRATAFIX\u2122 Symmetric PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 2-0 Violet 18 45",
+    "Diameter": null,
+    "Length": "45",
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXPP1A201",
+    "Description": "Cutting Edge Reverse Suture USP 1 Violet 18 45",
+    "Diameter": null,
+    "Length": "45",
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "SXPP1A203",
+    "Description": "Cutting Edge Reverse Suture USP 1 Violet 24 60",
+    "Diameter": null,
+    "Length": "60",
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXPP1A205",
+    "Description": "Cutting Edge Reverse Suture USP 1 Violet 24 60",
+    "Diameter": null,
+    "Length": "60",
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXPP1A200",
+    "Description": "Cutting Edge Reverse Suture USP 0 Violet 18 45",
+    "Diameter": null,
+    "Length": "45",
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "SXMP1B101",
+    "Description": "PS-1, 3/8 Circle, 24mm3-0 Undyed 12 30",
+    "Diameter": 24,
+    "Length": 30,
+    "Packing unit": "6 per box",
+    "Meril_code": "ACGC20 4216"
+  },
+  {
+    "Article_Number": "SXMP1B102",
+    "Description": "PS-1, 3/8 Circle, 24mm3-0 Undyed 18 45",
+    "Diameter": 24,
+    "Length": 45,
+    "Packing unit": "6 per box",
+    "Meril_code": "ME4226"
+  },
+  {
+    "Article_Number": "SXMP1B103",
+    "Description": "PS-1, 3/8 Circle, 24mm3-0 Undyed 24 60",
+    "Diameter": 24,
+    "Length": 60,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXMP1B104",
+    "Description": "PS-2, 3/8 Circle, 19mm3-0 Undyed 12 30",
+    "Diameter": 19,
+    "Length": 30,
+    "Packing unit": "6 per box",
+    "Meril_code": "ME4216"
+  },
+  {
+    "Article_Number": "SXMP1B107",
+    "Description": "PS-2, 3/8 Circle, 19mm3-0 Undyed 18 45",
+    "Diameter": 19,
+    "Length": 45,
+    "Packing unit": "6 per box",
+    "Meril_code": "ME4216"
+  },
+  {
+    "Article_Number": "SXMP1B108",
+    "Description": "PS-2, 3/8 Circle, 19mm3-0 Undyed 24 60",
+    "Diameter": 19,
+    "Length": 60,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXMP1B109",
+    "Description": "PS-2, 3/8 Circle, 19mm3-0 Undyed 27 70",
+    "Diameter": 19,
+    "Length": 70,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXMP1B117",
+    "Description": "PS-2, 3/8 Circle, 19mm4-0 Undyed 12 30",
+    "Diameter": 19,
+    "Length": 30,
+    "Packing unit": "6 per box",
+    "Meril_code": "ME4217"
+  },
+  {
+    "Article_Number": "SXMP1B118",
+    "Description": "PS-2, 3/8 Circle, 19mm4-0 Undyed 18 45",
+    "Diameter": 19,
+    "Length": 45,
+    "Packing unit": "6 per box",
+    "Meril_code": "ME4217"
+  },
+  {
+    "Article_Number": "SXMP1B119",
+    "Description": "PS-2, 3/8 Circle, 19mm4-0 Undyed 27 70",
+    "Diameter": 19,
+    "Length": 70,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXMP1B413",
+    "Description": "SH, 1/2 Circle, 26mm2-0 Undyed 9 23",
+    "Diameter": 26,
+    "Length": 23,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXMP1B427",
+    "Description": "SH, 1/2 Circle, 26mm3-0 Undyed 9 23",
+    "Diameter": 26,
+    "Length": 23,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXMP1B409",
+    "Description": "SH, 1/2 Circle, 26mm2-0 Undyed 9 23",
+    "Diameter": 26,
+    "Length": 23,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXMP1B413",
+    "Description": "CT-1, 1/2 Circle, 36mm2-0 Undyed 18 45",
+    "Diameter": 36,
+    "Length": 45,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXMP1B421",
+    "Description": "STRATAFIX\u2122 Spiral MONOCRYL\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional undyed Cutting Edge Reverse Suture USP 2-0 Undyed 27 (cm) 70 (cm)",
+    "Diameter": null,
+    "Length": "27",
+    "Packing unit": "12 per box",
+    "Meril_code": "APQM01 2347"
+  },
+  {
+    "Article_Number": "SXMP1B104",
+    "Description": "STRATAFIX\u2122 Spiral MONOCRYL\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional undyed Cutting Edge Reverse Suture USP 3-0 Undyed 27 (cm) 70 (cm)",
+    "Diameter": null,
+    "Length": "27",
+    "Packing unit": "12 per box",
+    "Meril_code": "APQM01 2346"
+  },
+  {
+    "Article_Number": "SXPP1B420",
+    "Description": "STRATAFIX\u2122 Spiral PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 3-0 Violet 6 (cm) 15 (cm)",
+    "Diameter": null,
+    "Length": "6",
+    "Packing unit": "12 per box",
+    "Meril_code": "APDX01 9262"
+  },
+  {
+    "Article_Number": "SXPP1B415",
+    "Description": "STRATAFIX\u2122 Spiral PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 2-0 Violet 6 (cm) 15 (cm)",
+    "Diameter": null,
+    "Length": "6",
+    "Packing unit": "12 per box",
+    "Meril_code": "APDX01 9352"
+  },
+  {
+    "Article_Number": "SXPP1B450",
+    "Description": "STRATAFIX\u2122 Spiral PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 0 Violet 12 (cm) 30 (cm)",
+    "Diameter": null,
+    "Length": "12",
+    "Packing unit": "12 per box",
+    "Meril_code": "APDX01 9352"
+  },
+  {
+    "Article_Number": "SXPP1B410",
+    "Description": "STRATAFIX\u2122 Spiral PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 2-0 Violet 12 (cm) 30 (cm)",
+    "Diameter": null,
+    "Length": "12",
+    "Packing unit": "12 per box",
+    "Meril_code": "APDX01 9352"
+  },
+  {
+    "Article_Number": "SXPP1B422",
+    "Description": "STRATAFIX\u2122 Spiral PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 3-0 Violet 6 (cm) 15 (cm)",
+    "Diameter": null,
+    "Length": "6",
+    "Packing unit": "12 per box",
+    "Meril_code": "APDF20 2345"
+  },
+  {
+    "Article_Number": "SXPP1B416",
+    "Description": "STRATAFIX\u2122 Spiral PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 2-0 Violet 12 (cm) 30 (cm)",
+    "Diameter": null,
+    "Length": "12",
+    "Packing unit": "12 per box",
+    "Meril_code": "APDF20 2346"
+  },
+  {
+    "Article_Number": "SXPP1B411",
+    "Description": "STRATAFIX\u2122 Spiral PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 2-0 Violet 18 (cm) 45 (cm)",
+    "Diameter": null,
+    "Length": "18",
+    "Packing unit": "12 per box",
+    "Meril_code": "APDX01 9352"
+  },
+  {
+    "Article_Number": "SXPP1B455",
+    "Description": "STRATAFIX\u2122 Spiral PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyed Taper Point Suture USP 0 Violet 9 (cm) 23 (cm)",
+    "Diameter": null,
+    "Length": "9",
+    "Packing unit": "12 per box",
+    "Meril_code": "APDX01 9352"
+  },
+  {
+    "Article_Number": "SXPP1B405",
+    "Description": "STRATAFIX\u2122 Spiral PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyedTaper Point Suture",
+    "Diameter": 26,
+    "Length": 30,
+    "Packing unit": "12 per box",
+    "Meril_code": "ACGC01 4226"
+  },
+  {
+    "Article_Number": "SXPP1B412",
+    "Description": "STRATAFIX\u2122 Spiral PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyedTaper Point Suture",
+    "Diameter": 36,
+    "Length": 70,
+    "Packing unit": "12 per box",
+    "Meril_code": "ME4227"
+  },
+  {
+    "Article_Number": "SXPP1B453",
+    "Description": "STRATAFIX\u2122 Spiral PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyedTaper Point Suture",
+    "Diameter": 22,
+    "Length": 23,
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXPP1B409",
+    "Description": "STRATAFIX\u2122 Spiral PDS\u2122 Plus Knotless Tissue Control Device \u2013 Unidirectional dyedTaper Point Suture",
+    "Diameter": 36,
+    "Length": 15,
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXMP2B410",
+    "Description": "STRATAFIX\u2122 Spiral MONOCRYL Plus Knotless Tissue Control Device - Bidirectional undyedReverse CuttingSuture",
+    "Diameter": 24,
+    "Length": 30,
+    "Packing unit": "12 per box",
+    "Meril_code": "APQM202317"
+  },
+  {
+    "Article_Number": "SXMP2B409",
+    "Description": "STRATAFIX\u2122 Spiral MONOCRYL Plus Knotless Tissue Control Device - Bidirectional undyedReverse CuttingSuture",
+    "Diameter": 19,
+    "Length": 30,
+    "Packing unit": "12 per box",
+    "Meril_code": "APQM202317"
+  },
+  {
+    "Article_Number": "SXMP2B408",
+    "Description": "STRATAFIX\u2122 Spiral MONOCRYL Plus Knotless Tissue Control Device - Bidirectional undyedReverse CuttingSuture",
+    "Diameter": 19,
+    "Length": 30,
+    "Packing unit": "12 per box",
+    "Meril_code": "APQM202317"
+  },
+  {
+    "Article_Number": "SXMP2B407",
+    "Description": "STRATAFIX\u2122 Spiral MONOCRYL Plus Knotless Tissue Control Device - Bidirectional undyedReverse CuttingSuture",
+    "Diameter": 19,
+    "Length": 14,
+    "Packing unit": "12 per box",
+    "Meril_code": "APQM202317"
+  },
+  {
+    "Article_Number": "SXMP2B401",
+    "Description": "Taper Point Suture",
+    "Diameter": 36,
+    "Length": 36,
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXPD2B202",
+    "Description": "STRATAFIX\u2122 Spiral PDO Knotless Tissue Control Device \u2013 Birectional dyed Reverse Cutting Suture USP Color Length EA/BX Code (In) (cm) OS-8, 1/2 Circle, 40mm1 Violet 14 36 12",
+    "Diameter": null,
+    "Length": null,
+    "Packing_unit": "12 per box",
+    "Meril_code": "ACGC01 4227"
+  },
+  {
+    "Article_Number": "SXPD2B400",
+    "Description": "STRATAFIX\u2122 Spiral PDO Knotless Tissue Control Device \u2013 Birectional dyed Taper Point Suture USP Color Length EA/BX Code (In) (cm) MO-4, 1/2 Circle, 36mm1 Violet 14 36 12",
+    "Diameter": null,
+    "Length": null,
+    "Packing_unit": "12 per box",
+    "Meril_code": "ME4227"
+  },
+  {
+    "Article_Number": "SXPD2B419",
+    "Description": "STRATAFIX\u2122 Spiral PDO Knotless Tissue Control Device \u2013 Birectional dyed Reverse Cutting Suture USP Color Length EA/BX Code (In) (cm) FS, 3/8 Circle, 26mm3 Violet 9 23 12",
+    "Diameter": null,
+    "Length": null,
+    "Packing_unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXPD2B408",
+    "Description": "STRATAFIX\u2122 Spiral PDO Knotless Tissue Control Device \u2013 Birectional dyed Taper Point Suture USP Color Length EA/BX Code (In) (cm) MH, 1/2 Circle, 36mm2 Violet 9 23 12",
+    "Diameter": null,
+    "Length": null,
+    "Packing_unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXPD2B412",
+    "Description": "STRATAFIX\u2122 Spiral PDO Knotless Tissue Control Device \u2013 Birectional dyed Taper Point Suture USP Color Length EA/BX Code (In) (cm) MH, 1/2 Circle, 36mm2 Violet 14 36 12",
+    "Diameter": null,
+    "Length": null,
+    "Packing_unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SXPD2B414",
+    "Description": "STRATAFIX\u2122 Spiral PDO Knotless Tissue Control Device \u2013 Birectional dyed Taper Point Suture USP Color Length EA/BX Code (In) (cm) SH, 1/2 Circle, 26mm2 Violet 5 14 12",
+    "Diameter": null,
+    "Length": null,
+    "Packing_unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "MCP493G",
+    "Description": "MONOCRYL\u2122 Plus Antibacterial (poliglecaprone 25) Suture P-3, 3/8 Circle, 13mm5-0 Undyed 1in X 18in 12",
+    "Diameter": 13,
+    "Length": 18,
+    "Packing unit": "12 per box",
+    "Meril_code": "APCL30 1326U"
+  },
+  {
+    "Article_Number": "MCP494G",
+    "Description": "MONOCRYL\u2122 Plus Antibacterial (poliglecaprone 25) Suture P-3, 3/8 Circle, 13mm4-0 Undyed 1in X 18in 12",
+    "Diameter": 13,
+    "Length": 18,
+    "Packing unit": "12 per box",
+    "Meril_code": "APCL30 1326U"
+  },
+  {
+    "Article_Number": "MCP935H",
+    "Description": "MONOCRYL\u2122 Plus Antibacterial (poliglecaprone 25) Suture PS-1, 3/8 Circle, 24mm4-0 Undyed 1in X 27in 36",
+    "Diameter": 24,
+    "Length": 27,
+    "Packing unit": "36 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "MCP496G",
+    "Description": "MONOCRYL\u2122 Plus Antibacterial (poliglecaprone 25) Suture PS-2, 3/8 Circle, 19mm4-0 Undyed 1in X 18in 12",
+    "Diameter": 19,
+    "Length": 18,
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "MCP426H",
+    "Description": "MONOCRYL\u2122 Plus Antibacterial (poliglecaprone 25) Suture PS-2, 3/8 Circle, 19mm4-0 Undyed 1in X 27in 36",
+    "Diameter": 19,
+    "Length": 27,
+    "Packing unit": "36 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "MCP936H",
+    "Description": "MONOCRYL\u2122 Plus Antibacterial (poliglecaprone 25) Suture PS-1, 3/8 Circle, 24mm3-0 Undyed 1in X 27in 36",
+    "Diameter": 24,
+    "Length": 27,
+    "Packing unit": "36 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "MCP427H",
+    "Description": "MONOCRYL\u2122 Plus Antibacterial (poliglecaprone 25) Suture PS-2, 3/8 Circle, 19mm3-0 Undyed 1in X 27in 36",
+    "Diameter": 19,
+    "Length": 27,
+    "Packing unit": "36 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "MCP497G",
+    "Description": "MONOCRYL\u2122 Plus Antibacterial (poliglecaprone 25) Suture PS-2, 3/8 Circle, 19mm3-0 Undyed 1in X 18in 12",
+    "Diameter": 19,
+    "Length": 18,
+    "Packing unit": "12 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "VCP714D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture RB-1, 1/2 Circle, 17mm4-0 Undyed 8in X 18in 12",
+    "Diameter": 17,
+    "Length": 18,
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2762"
+  },
+  {
+    "Article_Number": "VCP864D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture SH, 1/2 Circle, 26mm3-0 Undyed 8in X 18in 12",
+    "Diameter": 26,
+    "Length": 18,
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2762"
+  },
+  {
+    "Article_Number": "VCP416H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture SH, 1/2 Circle, 26mm3-0 Undyed 1in X 27in 36",
+    "Diameter": 26,
+    "Length": 27,
+    "Packing unit": "36 per box",
+    "Meril_code": "APGF20 2762"
+  },
+  {
+    "Article_Number": "VCP774D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture SH, 1/2 Circle, 26mm3-0 Violet 8in X 18in 12",
+    "Diameter": 26,
+    "Length": 18,
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2762"
+  },
+  {
+    "Article_Number": "VCP316H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture Taper Point Suture USP Color Length EA/BX Code SH, 1/2 Circle, 26mm3-0 Violet 1in X 27in 36",
+    "Diameter": null,
+    "Length": "1in X 27in",
+    "Packing unit": "36 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP713D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture RB-1, 1/2 Circle, 17mm3-0 Violet 8in X 18in 12",
+    "Diameter": null,
+    "Length": "8in X 18in",
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP417H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture SH, 1/2 Circle, 26mm2-0 Undyed 1in X 27in 36",
+    "Diameter": null,
+    "Length": "1in X 27in",
+    "Packing unit": "36 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP775D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture SH, 1/2 Circle, 26mm2-0 Violet 8in X 18in 12",
+    "Diameter": null,
+    "Length": "8in X 18in",
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP945H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CT-1, 1/2 Circle, 36mm2-0 Undyed 1in X 36in 36",
+    "Diameter": null,
+    "Length": "1in X 36in",
+    "Packing unit": "36 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP839D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CT-1, 1/2 Circle, 36mm2-0 Undyed 8in X 18in 12",
+    "Diameter": null,
+    "Length": "8in X 18in",
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP259H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CT-1, 1/2 Circle, 36mm2-0 Undyed 1in X 27in 36",
+    "Diameter": null,
+    "Length": "1in X 27in",
+    "Packing unit": "36 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP739D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CT-1, 1/2 Circle, 36mm2-0 Violet 8in X 18in 12",
+    "Diameter": null,
+    "Length": "8in X 18in",
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP726D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CT-2, 1/2 Circle, 26mm2-0 Violet 8in X 18in 12",
+    "Diameter": null,
+    "Length": "8in X 18in",
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP269H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CT-2, 1/2 Circle, 26mm2-0 Undyed 1in X 27in 36",
+    "Diameter": null,
+    "Length": "1in X 27in",
+    "Packing unit": "36 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP762D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CP-2, 1/2 Circle, 26mm2-0 Undyed 8in X 18in 12",
+    "Diameter": null,
+    "Length": "8in X 18in",
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCPP31D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CT-1, 1/2 Circle, 36mm0 Violet 8in X 27in 12",
+    "Diameter": null,
+    "Length": "8in X 27in",
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCPP41D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CT-1, 1/2 Circle, 36mm0 Undyed 8in X 27in 12",
+    "Diameter": null,
+    "Length": "8in X 27in",
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP946H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CT-1, 1/2 Circle, 36mm0 Undyed 1in X 36in 36",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "36 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP840D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CT-1, 1/2 Circle, 36mm0 Undyed 8in X 18in 12",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2762"
+  },
+  {
+    "Article_Number": "VCP740D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CT-1, 1/2 Circle, 36mm0 Violet 8in X 18in 12",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2762"
+  },
+  {
+    "Article_Number": "VCP346H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CT-1, 1/2 Circle, 36mm0 Violet 1in X 36in 36",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "36 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP260H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CT-1, 1/2 Circle, 36mm0 Undyed 1in X 27in 36",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "36 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP701D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture MO-4, 1/2 Circle, 36mm0 Violet 8in X 18in 12",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2762"
+  },
+  {
+    "Article_Number": "VCP727D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CT-2, 1/2 Circle, 26mm0 Violet 8in X 18in 12",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2762"
+  },
+  {
+    "Article_Number": "VCP270H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CT-2, 1/2 Circle, 26mm0 Undyed 1in X 27in 36",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "36 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP603H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture UR-6, 5/8 Circle, 26mm0 Violet 1in X 27in 36",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "36 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP947H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CT-1, 1/2 Circle, 36mm1 Undyed 1in X 36in 36",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "36 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP841D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CT-1, 1/2 Circle, 36mm1 Undyed 8in X 18in 12",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2762"
+  },
+  {
+    "Article_Number": "VCP741D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CT-1, 1/2 Circle, 36mm1 Violet 8in X 18in 12",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2762"
+  },
+  {
+    "Article_Number": "VCP765D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture CTX, 1/2 Circle, 48mm1 Violet 8in X 18in 12",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2762"
+  },
+  {
+    "Article_Number": "VCP790D",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture Cutting Edge Reverse Suture USP Color Length EA/BX",
+    "Diameter": null,
+    "Length": "8in",
+    "Packing unit": "12 per box",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP266H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture Cutting Edge Prime Reverse Suture USP Color Length EA/BX",
+    "Diameter": null,
+    "Length": "1in",
+    "Packing unit": "36",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP977H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture Cutting Edge Prime Reverse Suture USP Color Length EA/BX",
+    "Diameter": null,
+    "Length": "1in",
+    "Packing unit": "36",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP426H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture Cutting Edge Prime Reverse Suture USP Color Length EA/BX",
+    "Diameter": null,
+    "Length": "1in",
+    "Packing unit": "36",
+    "Meril_code": "APGF20 2762"
+  },
+  {
+    "Article_Number": "VCP496H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture Cutting Edge Prime Reverse Suture USP Color Length EA/BX",
+    "Diameter": null,
+    "Length": "1in",
+    "Packing unit": "36",
+    "Meril_code": "APGF20 2762"
+  },
+  {
+    "Article_Number": "VCP427H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture Cutting Edge Prime Reverse Suture USP Color Length EA/BX",
+    "Diameter": null,
+    "Length": "1in",
+    "Packing unit": "36",
+    "Meril_code": "APGF20 2762"
+  },
+  {
+    "Article_Number": "VCP497H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture Cutting Edge Prime Reverse Suture USP Color Length EA/BX",
+    "Diameter": null,
+    "Length": "1in",
+    "Packing unit": "36",
+    "Meril_code": "APGF20 2762"
+  },
+  {
+    "Article_Number": "VCP936H",
+    "Description": "COATED VICRYL\u2122 Plus Antibacterial (polyglactin 910) Suture Cutting Edge Prime Reverse Suture USP Color Length EA/BX",
+    "Diameter": null,
+    "Length": "1in",
+    "Packing unit": "36",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "VCP110G",
+    "Description": "No Needle Suture USP Color Length EA/BX",
+    "Diameter": null,
+    "Length": "12in",
+    "Packing unit": "12",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "VCP111G",
+    "Description": "No Needle Suture USP Color Length EA/BX",
+    "Diameter": null,
+    "Length": "12in",
+    "Packing unit": "12",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "EP8701H",
+    "Description": "EVERPOINT PROLENE\u2122 Polypropylene Suture Taper PointSuture USP Color Length EA/BX Code BV-1 EVP Double Armed7-0 Blue 1in X 28in 36",
+    "Diameter": null,
+    "Length": 28,
+    "Packing unit": "36 per box",
+    "Meril_code": "APPL01 834"
+  },
+  {
+    "Article_Number": "EPM8745",
+    "Description": "EVERPOINT PROLENE\u2122 Polypropylene Suture Taper PointSuture USP Color Length EA/BX Code BV175-8 EVP Double Armed7-0 Blue 4in X 24in 12",
+    "Diameter": null,
+    "Length": 24,
+    "Packing unit": "12 per box",
+    "Meril_code": "APPL01 843"
+  },
+  {
+    "Article_Number": "EPM8735",
+    "Description": "EVERPOINT PROLENE\u2122 Polypropylene Suture Taper PointSuture USP Color Length EA/BX Code BV175-6 EVP Double Armed7-0 Blue 4in X 24in 12",
+    "Diameter": null,
+    "Length": 24,
+    "Packing unit": "12 per box",
+    "Meril_code": "APPL01 843"
+  },
+  {
+    "Article_Number": "EP8702H",
+    "Description": "EVERPOINT PROLENE\u2122 Polypropylene Suture Taper PointSuture USP Color Length EA/BX Code BV-1 EVP Double Armed7-0 Blue 1in X 24in 36",
+    "Diameter": null,
+    "Length": 24,
+    "Packing unit": "36 per box",
+    "Meril_code": "APPL01 834"
+  },
+  {
+    "Article_Number": "EP8703H",
+    "Description": "EVERPOINT PROLENE\u2122 Polypropylene Suture Taper PointSuture USP Color Length EA/BX Code BV-1 EVP Double Armed7-0 Blue 1in X 30in 36",
+    "Diameter": null,
+    "Length": 30,
+    "Packing unit": "36 per box",
+    "Meril_code": "APPL01 834"
+  },
+  {
+    "Article_Number": "EP8805H",
+    "Description": "EVERPOINT PROLENE\u2122 Polypropylene Suture Taper PointSuture USP Color Length EA/BX Code BV-1 EVP Double Armed6-0 Blue 1in X 24in 36",
+    "Diameter": null,
+    "Length": 24,
+    "Packing unit": "36 per box",
+    "Meril_code": "APPL01 834"
+  },
+  {
+    "Article_Number": "EP8726H",
+    "Description": "EVERPOINT PROLENE\u2122 Polypropylene Suture Taper PointSuture USP Color Length EA/BX Code C-1 EVP Double Armed6-0 Blue 1in X 24in 36",
+    "Diameter": null,
+    "Length": 24,
+    "Packing unit": "36 per box",
+    "Meril_code": "APPL01 834"
+  },
+  {
+    "Article_Number": "EPM8702",
+    "Description": "EVERPOINT PROLENE\u2122 Polypropylene Suture Taper PointSuture USP Color Length EA/BX Code BV-1 EVP Double Armed7-0 Blue 4in X 24in 12",
+    "Diameter": null,
+    "Length": 24,
+    "Packing unit": "12 per box",
+    "Meril_code": "APPL01 843"
+  },
+  {
+    "Article_Number": "EPM8706",
+    "Description": "EVERPOINT PROLENE\u2122 Polypropylene Suture Taper PointSuture USP Color Length EA/BX Code C-1 EVP Double Armed6-0 Blue 4in X 30in 12",
+    "Diameter": null,
+    "Length": 30,
+    "Packing unit": "12 per box",
+    "Meril_code": "APPL01 843"
+  },
+  {
+    "Article_Number": "EP8735H",
+    "Description": "EVERPOINT PROLENE\u2122 Polypropylene Suture Taper PointSuture USP Color Length EA/BX Code BV175-6 EVP Double Armed7-0 Blue 1in X 24in 36",
+    "Diameter": null,
+    "Length": 24,
+    "Packing unit": "36 per box",
+    "Meril_code": "APPL01 834"
+  },
+  {
+    "Article_Number": "EPM8706H",
+    "Description": "EVERPOINT PROLENE\u2122 Polypropylene Suture Taper PointSuture USP Color Length EA/BX Code C-1 EVP Double Armed6-0 Blue 1in X 30in 36",
+    "Diameter": null,
+    "Length": 30,
+    "Packing unit": "36 per box",
+    "Meril_code": "APPL01 843"
+  },
+  {
+    "Article_Number": "EPH8720H",
+    "Description": "EVERPOINT PROLENE\u2122 Polypropylene Suture Taper Point Suture USP 5-0 Blue 1in X 36in",
+    "Diameter": null,
+    "Length": 36,
+    "Packing unit": "36 per box",
+    "Meril_code": "APPL01 883"
+  },
+  {
+    "Article_Number": "9702H",
+    "Description": "BV-1 Double Armed 5-0 Blue 1in X 24in",
+    "Diameter": null,
+    "Length": 24,
+    "Packing unit": "36 per box",
+    "Meril_code": "APPL01 840"
+  },
+  {
+    "Article_Number": "9706H",
+    "Description": "C-1 Double Armed 4-0 Blue 1in X 30in",
+    "Diameter": null,
+    "Length": 30,
+    "Packing unit": "36 per box",
+    "Meril_code": "APPL01 843"
+  },
+  {
+    "Article_Number": "EPH8725H",
+    "Description": "C-1 Double Armed 5-0 Blue 1in X 24in * Hemo-Seal\u2122 Technology",
+    "Diameter": null,
+    "Length": 24,
+    "Packing unit": "36 per box",
+    "Meril_code": "APPL01840NE"
+  },
+  {
+    "Article_Number": "EPH9702H",
+    "Description": "BV-1 Double Armed 5-0 Blue 1in X 24in * Hemo-Seal\u2122 Technology",
+    "Diameter": null,
+    "Length": 24,
+    "Packing unit": "36 per box",
+    "Meril_code": "APPL01840Q1"
+  },
+  {
+    "Article_Number": "HS6857H",
+    "Description": "RB-1 Double Armed 4-0 Blue 1in X 36in",
+    "Diameter": null,
+    "Length": 36,
+    "Packing unit": "36 per box",
+    "Meril_code": "APPL01 883"
+  },
+  {
+    "Article_Number": "CLR222US",
+    "Description": "2-octylcyanoacrylate topical skin adhesive applicator. Flexible, self-adhesive polyester mesh",
+    "Diameter": null,
+    "Length": 3.8,
+    "Packing unit": "2 per box",
+    "Meril_code": "BCA-01"
+  },
+  {
+    "Article_Number": "CLR422US",
+    "Description": "2-octylcyanoacrylate topical skin adhesive applicator. Flexible, self-adhesive polyester mesh",
+    "Diameter": null,
+    "Length": 3.8,
+    "Packing unit": "2 per box",
+    "Meril_code": "BCA-01"
+  },
+  {
+    "Article_Number": "CLR602US",
+    "Description": "2-octylcyanoacrylate topical skin adhesive applicator. Flexible, self-adhesive polyester mesh tape dispenser",
+    "Diameter": null,
+    "Length": 3.8,
+    "Packing unit": "2 per box",
+    "Meril_code": "BCA-01"
+  },
+  {
+    "Article_Number": "DNX122",
+    "Description": "octylcyanoacrylate formulation with an easy-to-use applicator for precise control for wide and fine line applications",
+    "Diameter": null,
+    "Length": 0.7,
+    "Packing unit": "12 per box",
+    "Meril_code": "BCA-01"
+  },
+  {
+    "Article_Number": "DNX62",
+    "Description": "octylcyanoacrylate formulation with an easy-to-use applicator for precise control for wide and fine line applications",
+    "Diameter": null,
+    "Length": 0.7,
+    "Packing unit": "6 per box",
+    "Meril_code": "BCA-01"
+  },
+  {
+    "Article_Number": "DHVM122",
+    "Description": "octylcyanoacrylate high viscosity formulation for small incisions and lacerations",
+    "Diameter": null,
+    "Length": 0.36,
+    "Packing unit": "12 per box",
+    "Meril_code": "BCA-01"
+  },
+  {
+    "Article_Number": "EC11",
+    "Description": "EN-3 Needle - O, 42\u201d Suture",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "EC12",
+    "Description": "EN-3 Needle - 2-0, 42\u201d Suture",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "ESS15",
+    "Description": "ENDO-HOLDER\u2019 Cannula (for use with 5mm diameter trocar)",
+    "Diameter": 5,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "EX10G",
+    "Description": "ETHIBOND\u2122 Extra Suture, ST-3 needle, 0, 42\u201d",
+    "Diameter": null,
+    "Length": 42,
+    "Packing unit": "12",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "JK10G",
+    "Description": "Coated VICRYL\u2122 Suture, ST-3 needle, O, 42\u201d",
+    "Diameter": null,
+    "Length": 42,
+    "Packing unit": "12",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "ZK10G",
+    "Description": "PDS\u2122 II Suture, ST-3 needle, O, 42\u201d",
+    "Diameter": null,
+    "Length": 42,
+    "Packing unit": "12",
+    "Meril_code": "APDX01 9352"
+  },
+  {
+    "Article_Number": "EZ10G",
+    "Description": "ENDOLOOP\u2122 Ligature made from PDS\u2122 II 0 18\u201d (polydioxanone) Suture",
+    "Diameter": null,
+    "Length": 18,
+    "Packing unit": "12",
+    "Meril_code": "APDX01 9262"
+  },
+  {
+    "Article_Number": "EJ10G",
+    "Description": "ENDOLOOP\u2122 Ligature made from VICRYL\u2122 0 18\u201d (polyglactin 910) Suture",
+    "Diameter": null,
+    "Length": 18,
+    "Packing unit": "12",
+    "Meril_code": "APGF20 2761"
+  },
+  {
+    "Article_Number": "E705R",
+    "Description": "ENDOPATH\u2122 Needle Holder, reusable, 5mm, 30cm length",
+    "Diameter": 5,
+    "Length": 300,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "SRNH1",
+    "Description": "Self Righting Needle Holder, reusable, 5mm, 30cm length",
+    "Diameter": 5,
+    "Length": 300,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "KA200",
+    "Description": "Sterile applier molded from the polymer poly (p-dioxanone).",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "XC200",
+    "Description": "Sterile, one-piece clips molded from the polymer poly (p-dioxanone).",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PRR35",
+    "Description": "PROXIMATE\u2122 Rotating Head Skin Staplers with 35 staples, staple leg length 3.9mm, staple wire diameter 0.53, staple crown size 5.7 regular.",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PRW35",
+    "Description": "PROXIMATE\u2122 Rotating Head Skin Staplers with 35 staples, staple leg length 3.9mm, staple wire diameter 0.58, staple crown size 6.9 white.",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PMW35",
+    "Description": "PROXIMATE\u2122 Plus MD Skin Stapler with 35 staples, staple leg length 3.9mm, staple wire diameter 0.58, staple crown size 6.9 wide.",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PXW35",
+    "Description": "PROXIMATE\u2122 Plus MD Skin Stapler with 35 staples, staple leg length 3.9mm, staple wire diameter 0.58, staple crown size 6.9 wide.",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "6",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "PSX",
+    "Description": "Squeeze handle staple extractor.",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "12",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "ELR12",
+    "Description": "DISPOSABLE BLADELESS TROCAR - 12MM diameter 100mm length.",
+    "Diameter": 12,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "ELR10",
+    "Description": "DISPOSABLE BLADELESS TROCAR - 10 MM diameter 100mm length.",
+    "Diameter": 10,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "ELR05",
+    "Description": "DISPOSABLE BLADELESS TROCAR - 05 MM diameter 100mm length.",
+    "Diameter": 5,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "ELR15",
+    "Description": "DISPOSABLE BLADELESS TROCAR - 15MM diameter, 100mm length.",
+    "Diameter": 15,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "41501",
+    "Description": "1\" disc (2.5cm) w/4mm center hole",
+    "Diameter": 6,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "41513",
+    "Description": "3/4\" disc (1.9cm) w/1.5mm center hole",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "41521",
+    "Description": "1\" disc (2.5cm) w/7mm center hole",
+    "Diameter": 13,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "EBF01",
+    "Description": "ENDOPATH\u2122 Bipolar Forceps",
+    "Diameter": 5,
+    "Length": null,
+    "Packing unit": "5 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "5DCS",
+    "Description": "ENDOPATH\u2122 Scissors, curved, with monopolar cautery, 5mm",
+    "Diameter": 5,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "5DSG",
+    "Description": "ENDOPATH\u2122 Grasper, 5mm",
+    "Diameter": 5,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "5DCD",
+    "Description": "ENDOPATH\u2122 Dissector, curved, with monopolar cautery, 5mm",
+    "Diameter": 5,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "BCD10",
+    "Description": "ENDOPATH\u2122 Dissector, blunt tip, 10mm, 3 per pouch, 12 pouches per sales unit",
+    "Diameter": 10,
+    "Length": null,
+    "Packing unit": "36 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "BTD05",
+    "Description": "ENDOPATH\u2122 Dissector, blunt tip, 5mm, 3 per pouch, 12 pouches per sales unit",
+    "Diameter": 5,
+    "Length": null,
+    "Packing unit": "36 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "5BB",
+    "Description": "ENDOPATH\u2122 Babcock, 5mm",
+    "Diameter": 5,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "10BB",
+    "Description": "ENDOPATH\u2122 Babcock, 10mm",
+    "Diameter": 10,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "POUCH",
+    "Description": "10mm 4 in x 6 in 224ml",
+    "Diameter": 10,
+    "Length": null,
+    "Packing unit": "6 per box",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "EH40",
+    "Description": "Reusable, purse string clamp",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2210",
+    "Description": "7mm flat, 3/4 fluted",
+    "Diameter": 7,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2211",
+    "Description": "7mm flat, full fluted",
+    "Diameter": 7,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2212",
+    "Description": "7mm flat, full fluted, 3/16\" trocar",
+    "Diameter": 7,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2213",
+    "Description": "10mm flat, 3/4 fluted",
+    "Diameter": 10,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2214",
+    "Description": "10mm flat, full fluted",
+    "Diameter": 10,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2215",
+    "Description": "10mm flat, full fluted, 3/16\" trocar",
+    "Diameter": 10,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2216",
+    "Description": "7mm flat, 3/4 fluted, 3/16\" trocar",
+    "Diameter": 7,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2217",
+    "Description": "10mm flat, 3/4 fluted, 3/16\" trocar",
+    "Diameter": 10,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2226",
+    "Description": "Hubless, 10Fr round",
+    "Diameter": 10,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2227",
+    "Description": "Hubless, 10Fr round, 1/8\" trocar",
+    "Diameter": 10,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2228",
+    "Description": "Hubless, 15Fr round",
+    "Diameter": 15,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2229",
+    "Description": "Hubless, 15Fr round, 3/16\" trocar",
+    "Diameter": 15,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2230",
+    "Description": "Hubless, 19Fr round",
+    "Diameter": 19,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2231",
+    "Description": "Hubless, 19Fr round, 1/4\" trocar",
+    "Diameter": 19,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2232",
+    "Description": "Hubless, 19Fr round, 1/4\" bendable trocar",
+    "Diameter": 19,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2233",
+    "Description": "Hubless, 15Fr round, 3/16\" bendable trocar",
+    "Diameter": 15,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2234",
+    "Description": "Hubless, 24Fr round",
+    "Diameter": 24,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2161",
+    "Description": "150ml closed wound drainage reservoir",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2162",
+    "Description": "450ml closed wound drainage reservoir",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2163",
+    "Description": "300ml closed wound drainage reservoir",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2160",
+    "Description": "100cc bulb suction reservoir",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2199",
+    "Description": "J-VAC Drain Adapters 1/4\"",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2298",
+    "Description": "J-VAC Drain Adapters 3/16\"",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "2209",
+    "Description": "J-VAC Drain Adapters 1/8\"",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "1",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "N/A",
+    "Description": "ARTISYN\u2122 Y-Shaped Mesh is indicated for use as a bridging material for sacrocolposuspension/sacrocolpopexy (laparotomy or laparoscopic approach) where surgical treatment for vaginal vault prolapse is warranted.",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "ME4226",
+    "Description": "CHROMIC CATGUT 1 X 76-45MM 3/8 Circle Round Body",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC01 4226"
+  },
+  {
+    "Article_Number": "ME4227",
+    "Description": "CHROMIC CATGUT 1 X 100-45MM 1/2 Circle Round Body",
+    "Diameter": null,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC01 4227"
+  },
+  {
+    "Article_Number": "ME4248",
+    "Description": "CHROMIC CATGUT 1 X 100-50MM 1/2 Circle Round Body",
+    "Diameter": null,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC01 4248"
+  },
+  {
+    "Article_Number": "ME4259",
+    "Description": "CHROMIC CATGUT 1 X 76-40MM 1/2 Circle Round Body",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC10 4246"
+  },
+  {
+    "Article_Number": "ME4216",
+    "Description": "CHROMIC CATGUT 2-0 X 76-30MM 3/8 Circle Round Body",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC20 4216"
+  },
+  {
+    "Article_Number": "ME4217",
+    "Description": "CHROMIC CATGUT 0 X 76-30MM 3/8 Circle Round Body",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC10 4242"
+  },
+  {
+    "Article_Number": "ME4221",
+    "Description": "CHROMIC CATGUT 0 X 76-40MM 3/8 Circle Round Body",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC10 4246"
+  },
+  {
+    "Article_Number": "ME4242",
+    "Description": "CHROMIC CATGUT 1 X 76-30MM 1/2 Circle Round Body",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC10 4242"
+  },
+  {
+    "Article_Number": "ME4241",
+    "Description": "CHROMIC CATGUT 2-0 X 76-30MM 1/2 Circle Round Body",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC20 4241"
+  },
+  {
+    "Article_Number": "ME4240",
+    "Description": "CHROMIC CATGUT 0 X 76-40MM 3/8 Circle Round Body",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC10 4246"
+  },
+  {
+    "Article_Number": "ME4259HT",
+    "Description": "CHROMIC CATGUT 1 X 76-40MM 1/2 Circle Round Body With less Memory Tray",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC10 4246"
+  },
+  {
+    "Article_Number": "N/A",
+    "Description": "GYNECARE INTERCEED Adhesion Barrier is indicated as an adjuvant in open (laparotomy) gynecologic pelvic surgery for reducing the incidence of postoperative pelvic adhesions after meticulous hemostasis is achieved consistent with microsurgical principles.",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "ORC F12",
+    "Description": "OXIDIZED REGENERATED CELLULOSE FIBRE 1'X2'",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "ORC F12"
+  },
+  {
+    "Article_Number": "ORC F24",
+    "Description": "OXIDIZED REGENERATED CELLULOSE FIBRE 2'X4'",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "ORC F24"
+  },
+  {
+    "Article_Number": "ORC F44",
+    "Description": "OXIDIZED REGENERATED CELLULOSE FIBRE\u0004'X4'",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "ORC F44"
+  },
+  {
+    "Article_Number": "ORC S214",
+    "Description": "OXIDIZED REGENERATED CELLULOSE STANDARD\u0002'X14'",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "ORC S214"
+  },
+  {
+    "Article_Number": "ORC S23",
+    "Description": "OXIDIZED REGENERATED CELLULOSE STANDARD 2'X3'",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "ORC S23"
+  },
+  {
+    "Article_Number": "ORC S48",
+    "Description": "OXIDIZED REGENERATED CELLULOSE STANDARD\u0004'X8'",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "ORC S48"
+  },
+  {
+    "Article_Number": "ORC W11",
+    "Description": "OXIDIZED REGENERATED CELLULOSE WOVEN\u0001'X1'",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "ORC W11"
+  },
+  {
+    "Article_Number": "ORC W135",
+    "Description": "OXIDIZED REGENERATED CELLULOSE WOVEN\u0001'X3.5'",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "ORC W135"
+  },
+  {
+    "Article_Number": "ORC W34",
+    "Description": "OXIDIZED REGENERATED CELLULOSE WOVEN 3'X4'",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "ORC W34"
+  },
+  {
+    "Article_Number": "SURGICEL",
+    "Description": "SURGICEL Powder",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "ORC F12"
+  },
+  {
+    "Article_Number": "SURGIFOAM",
+    "Description": "SURGIFOAM\u2122 is a sterile, water-insoluble, malleable, porcine gelatin absorbable sponge or powder intended for hemostatic use by applying to a bleeding surface.",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "FAGS-POWDER 1GM"
+  },
+  {
+    "Article_Number": "BCA-01",
+    "Description": "TOPICAL SKIN Adhesive Glue (TUBE 1ML X 6)",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FAGS-8007EST",
+    "Description": "Absorbable Gelatin Sponge 80 X 07MM ENDOSCOPIC TAMPON",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FAGS-8030T",
+    "Description": "Absorbable Gelatin Sponge 80*30 TAMPON",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FAGS-805001S",
+    "Description": "Absorbable Gelatin Sponge 80*50*1 FILM",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FAGS-805010NT",
+    "Description": "Absorbable Gelatin Sponge 80*50*10 NO TOUCH",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FAGS-805010STD",
+    "Description": "Absorbable Gelatin Sponge 80*50*10 STANDARD",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FAGS-POWDER 1GM",
+    "Description": "Absorbable Gelatin POWDER",
+    "Diameter": null,
+    "Length": null,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FTOA-10015",
+    "Description": "OPEN APPLICATOR for Small Titanium clip 15CM length",
+    "Diameter": null,
+    "Length": 150,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FTOA-10020",
+    "Description": "OPEN APPLICATOR for Small Titanium clip 20CM length",
+    "Diameter": null,
+    "Length": 200,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FTOA-10028",
+    "Description": "OPEN APPLICATOR for Small Titanium clip 28CM length",
+    "Diameter": null,
+    "Length": 280,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FTOA-20015",
+    "Description": "OPEN APPLICATOR for Medium Titanium clip 15CM length",
+    "Diameter": null,
+    "Length": 150,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FTOA-20020",
+    "Description": "OPEN APPLICATOR for Medium Titanium clip 20CM length",
+    "Diameter": null,
+    "Length": 200,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FTOA-20028",
+    "Description": "OPEN APPLICATOR for Medium Titanium clip 28CM length",
+    "Diameter": null,
+    "Length": 280,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FTOA-30015",
+    "Description": "OPEN APPLICATOR for Medium-Large Titanium clip 15CM length",
+    "Diameter": null,
+    "Length": 150,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FTOA-30020",
+    "Description": "OPEN APPLICATOR for Medium-Large Titanium clip 20CM length",
+    "Diameter": null,
+    "Length": 200,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FTOA-30028",
+    "Description": "OPEN APPLICATOR for Medium-Large Titanium clip 28CM length",
+    "Diameter": null,
+    "Length": 280,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FTOA-40015",
+    "Description": "OPEN APPLICATOR for Large Titanium clip 15CM length",
+    "Diameter": null,
+    "Length": 150,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FTOA-40020",
+    "Description": "OPEN APPLICATOR for Large Titanium clip 20CM length",
+    "Diameter": null,
+    "Length": 200,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "FTOA-40028",
+    "Description": "OPEN APPLICATOR for Large Titanium clip 28CM length",
+    "Diameter": null,
+    "Length": 280,
+    "Packing unit": "N/A",
+    "Meril_code": "N/A"
+  },
+  {
+    "Article_Number": "ME4216",
+    "Description": "CHROMIC CATGUT 2-0 X 76-30MM 3/8 CIRCLE ROUND BODY",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC20 4216"
+  },
+  {
+    "Article_Number": "ME4217",
+    "Description": "CHROMIC CATGUT 0 X 76-30MM 3/8 CIRCLE ROUND BODY",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC10 4246"
+  },
+  {
+    "Article_Number": "ME4221",
+    "Description": "CHROMIC CATGUT 0 X 76-40MM 3/8 CIRCLE ROUND BODY",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC10 4226"
+  },
+  {
+    "Article_Number": "ME4226",
+    "Description": "CHROMIC CATGUT 1 X 76-45MM 3/8 CIRCLE ROUND BODY",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC01 4226"
+  },
+  {
+    "Article_Number": "ME4227",
+    "Description": "CHROMIC CATGUT 1 X 100-45MM 1/2 CIRCLE ROUND BODY",
+    "Diameter": null,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC01 4227"
+  },
+  {
+    "Article_Number": "ME4245",
+    "Description": "CHROMIC CATGUT 2-0 X 76-40MM 1/2 CIRCLE ROUND BODY",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC20 4241"
+  },
+  {
+    "Article_Number": "ME4242",
+    "Description": "CHROMIC CATGUT 0 X 76-40MM 1/2 CIRCLE ROUND BODY",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC10 4242"
+  },
+  {
+    "Article_Number": "ME4242NX",
+    "Description": "CHROMIC CATGUT 0 X 100-30MM 1/2 CIRCLE ROUND BODY",
+    "Diameter": null,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC10 4296"
+  },
+  {
+    "Article_Number": "ME4246",
+    "Description": "CHROMIC CATGUT 0 X 76-40MM 1/2 CIRCLE ROUND BODY",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC10 4243"
+  },
+  {
+    "Article_Number": "ME4226",
+    "Description": "CHROMIC CATGUT 1 X 76-45MM 3/8 CIRCLE ROUND BODY",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC01 4226"
+  },
+  {
+    "Article_Number": "ME4227",
+    "Description": "CHROMIC CATGUT 1 X 100-45MM 1/2 CIRCLE ROUND BODY",
+    "Diameter": null,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC01 4227"
+  },
+  {
+    "Article_Number": "ME4242",
+    "Description": "CHROMIC CATGUT 0 X 76-40MM 1/2 CIRCLE ROUND BODY",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC10 4246"
+  },
+  {
+    "Article_Number": "ME4241",
+    "Description": "CHROMIC CATGUT 2-0 X 76-30MM 1/2 CIRCLE ROUND BODY",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC20 4241"
+  },
+  {
+    "Article_Number": "ME4237",
+    "Description": "CHROMIC CATGUT 3-0 X 76-20MM 1/2 CIRCLE ROUND BODY",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC30 4237"
+  },
+  {
+    "Article_Number": "ME4229",
+    "Description": "CHROMIC CATGUT 0 X 100-45MM 1/2 CIRCLE ROUND BODY",
+    "Diameter": null,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC01 4249"
+  },
+  {
+    "Article_Number": "ME4245",
+    "Description": "CHROMIC CATGUT 2-0 X 76-40MM 1/2 CIRCLE ROUND BODY",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC20 4255"
+  },
+  {
+    "Article_Number": "ME4248",
+    "Description": "CHROMIC CATGUT 1 X 100-50MM 1/2 CIRCLE ROUND BODY",
+    "Diameter": null,
+    "Length": 100,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC01 4248"
+  },
+  {
+    "Article_Number": "ME4249",
+    "Description": "CHROMIC CATGUT 2-0 X 76-45MM 1/2 CIRCLE ROUND BODY",
+    "Diameter": null,
+    "Length": 76,
+    "Packing unit": "N/A",
+    "Meril_code": "ACGC01 4259"
+  }
+]
